@@ -89,7 +89,8 @@ Design notes that came up while doing it:
   it can reach 16,384 and raise `rom_cnt_max`.
 * FIFO depth: depth ≥ B · (1 − f_rd / f_wr). A batch is B = 4 words, one word is written per clock and one word is
   read per 16,000 clocks, so 4 · (1 − 1 / 16,000) = 3.99975 → 4. Almost nothing is read during a batch, and the four
-  words come on top of the words that are already in the FIFO.
+  words come on top of the words that are already in the FIFO. The depth is 8, the smallest power of two above the
+  highest fill of 6, which also leaves a safety margin of two words below `full`.
 * FIFO thresholds: a batch is four pushes and starts only when `almost_empty` is on, so the highest fill is
   `ae_level` + 4 = 6 ≤ 8. A batch can start at any fill below `af_thresh`, so `af_thresh` − 1 + 4 ≤ 8, which gives
   `af_thresh` ≤ 5. `fifo_rgf` drops a write that breaks these limits. `full` is never reached and stays as a guard.
