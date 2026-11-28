@@ -203,7 +203,8 @@ three `.mem` files pixel by pixel: 0 wrong pixels out of 65,536. In every run th
 
 ![image received on the PC](board_test/received_image.png)
 
-A full image is 1,048,576 bytes. The higher rates were built by changing `BAUD_RATE` only.
+A full image is 1,048,576 bytes. The higher rates were built by changing `BAUD_RATE` only. `ser.rtscts` in the script
+is `False` in the runs with flow control off and `True` in the `rtscts` runs.
 
 | Case | Baud (set / FPGA) | Flow control | Time (calculated / measured) | Result |
 |---|---|---|---|---|
