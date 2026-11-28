@@ -279,7 +279,6 @@ results/                   1_simulation  2_lint_and_rtl  3_synthesis  4_implemen
                            bitstream_summary.txt
 board_test/                annotated photos
 lab7_rgf.xlsx              the register map, one sheet per register file
-lab7_tb_split.xlsx         the list of testbenches and what each one checks
 gen_sin_values.py, table_generator.py   write the sine table
 uart_demo.py, uart_demo_info.txt, uart_demo_log.txt   the board demo, how to run it and the log of the run
 ```
