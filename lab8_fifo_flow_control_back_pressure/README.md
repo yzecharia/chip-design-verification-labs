@@ -195,10 +195,11 @@ module and with the register names in the routed netlist (947). The differences:
 
 ## On the board
 
-[`img_receive.py`](img_receive.py) reads `img_status`, writes `start`, receives the 65,536 pixel messages, checks
-the coordinates, builds the image and reads `img_tx_monitor`. I compared the received image with the three `.mem`
-files pixel by pixel: 0 wrong pixels out of 65,536. In every run the FPGA reported `complete` = 1 and
-`row_cnt` = 256. [`uart_img.py`](uart_img.py) repeats the transfer five times and prints the time of each run.
+[`uart_img.py`](uart_img.py) reads `img_tx_monitor`, writes `start`, receives the 65,536 pixel messages, puts each
+pixel at the row and column of its message, saves the image and reads `img_tx_monitor` again. It repeats the
+transfer five times and prints the byte count and the time of each run. I compared the received image with the
+three `.mem` files pixel by pixel: 0 wrong pixels out of 65,536. In every run the FPGA reported `complete` = 1 and
+`row_cnt` = 256.
 
 ![image received on the PC](board_test/received_image.png)
 
@@ -238,5 +239,5 @@ results/                    1_simulation  2_lint_and_rtl  3_synthesis  4_impleme
                             bitstream_summary.txt
 board_test/                 the image received on the PC
 lab8_rgf.xlsx               the register map, one sheet per register file
-img_receive.py, uart_img.py the PC side of the board test
+uart_img.py                 the PC side of the board test
 ```
