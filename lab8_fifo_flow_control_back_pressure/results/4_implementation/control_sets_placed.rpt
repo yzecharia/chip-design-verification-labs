@@ -1,0 +1,96 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (lin64) Build 6299465 Fri Nov 14 12:34:56 MST 2025
+| Date         : Sat Nov 28 12:36:57 2026
+| Host         : cbda190fb19f running 64-bit unknown
+| Command      : report_control_sets -verbose -file chip_top_control_sets_placed.rpt
+| Design       : chip_top
+| Device       : xc7a100t
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Control Set Information
+
+Table of Contents
+-----------------
+1. Summary
+2. Histogram
+3. Flip-Flop Distribution
+4. Detailed Control Set Information
+
+1. Summary
+----------
+
++----------------------------------------------------------+-------+
+|                          Status                          | Count |
++----------------------------------------------------------+-------+
+| Total control sets                                       |    18 |
+|    Minimum number of control sets                        |    18 |
+|    Addition due to synthesis replication                 |     0 |
+|    Addition due to physical synthesis replication        |     0 |
+| Unused register locations in slices containing registers |    53 |
++----------------------------------------------------------+-------+
+* Control sets can be merged at opt_design using control_set_merge or merge_equivalent_drivers
+** Run report_qor_suggestions for automated merging and remapping suggestions
+
+
+2. Histogram
+------------
+
++--------------------+-------+
+|       Fanout       | Count |
++--------------------+-------+
+| Total control sets |    18 |
+| >= 0 to < 4        |     1 |
+| >= 4 to < 6        |     4 |
+| >= 6 to < 8        |     1 |
+| >= 8 to < 10       |     3 |
+| >= 10 to < 12      |     2 |
+| >= 12 to < 14      |     0 |
+| >= 14 to < 16      |     0 |
+| >= 16              |     7 |
++--------------------+-------+
+* Control sets can be remapped at either synth_design or opt_design
+
+
+3. Flip-Flop Distribution
+-------------------------
+
++--------------+-----------------------+------------------------+-----------------+--------------+
+| Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
++--------------+-----------------------+------------------------+-----------------+--------------+
+| No           | No                    | No                     |               3 |            3 |
+| No           | No                    | Yes                    |              48 |           23 |
+| No           | Yes                   | No                     |               0 |            0 |
+| Yes          | No                    | No                     |               0 |            0 |
+| Yes          | No                    | Yes                    |             337 |           95 |
+| Yes          | Yes                   | No                     |             559 |          194 |
++--------------+-----------------------+------------------------+-----------------+--------------+
+
+
+4. Detailed Control Set Information
+-----------------------------------
+
++----------------+--------------------------------------------------------+---------------------------------+------------------+----------------+--------------+
+|  Clock Signal  |                      Enable Signal                     |         Set/Reset Signal        | Slice Load Count | Bel Load Count | Bels / Slice |
++----------------+--------------------------------------------------------+---------------------------------+------------------+----------------+--------------+
+|  clk_IBUF_BUFG |                                                        |                                 |                3 |              3 |         1.00 |
+|  clk_IBUF_BUFG | uart_top_i/tx_phy_i/baud_gen_i/state_reg[0]            | uart_top_i/rx_mac_i/reset_n_reg |                1 |              4 |         4.00 |
+|  clk_IBUF_BUFG | uart_top_i/rx_mac_i/FSM_onehot_state[3]_i_1_n_0        | uart_top_i/rx_mac_i/reset_n_reg |                3 |              4 |         1.33 |
+|  clk_IBUF_BUFG | uart_top_i/tx_mac_i/byte_cnt[3]_i_1_n_0                | uart_top_i/rx_mac_i/reset_n_reg |                2 |              4 |         2.00 |
+|  clk_IBUF_BUFG | img_rgf_i/img_ctrl_reg[start]_4[0]                     | uart_top_i/rx_mac_i/reset_n_reg |                2 |              4 |         2.00 |
+|  clk_IBUF_BUFG | uart_top_i/rx_phy_i/cycles_cnt[6]_i_1_n_0              | uart_top_i/rx_mac_i/reset_n_reg |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | uart_top_i/rx_phy_i/sh_en                              | uart_top_i/rx_mac_i/reset_n_reg |                3 |              8 |         2.67 |
+|  clk_IBUF_BUFG | uart_top_i/parser_i/msg_reg[msg_data][data][0][4]_0[0] | uart_top_i/rx_mac_i/reset_n_reg |                1 |              8 |         8.00 |
+|  clk_IBUF_BUFG | uart_top_i/tx_phy_i/baud_gen_i/E[0]                    | uart_top_i/rx_mac_i/reset_n_reg |                3 |              9 |         3.00 |
+|  clk_IBUF_BUFG | img_rgf_i/col_cnt[9]_i_1_n_0                           | uart_top_i/rx_mac_i/reset_n_reg |                4 |             10 |         2.50 |
+|  clk_IBUF_BUFG | img_rgf_i/row_cnt[9]_i_1_n_0                           | uart_top_i/rx_mac_i/reset_n_reg |                3 |             10 |         3.33 |
+|  clk_IBUF_BUFG | fifo_i/state_reg                                       |                                 |                4 |             32 |         8.00 |
+|  clk_IBUF_BUFG | uart_top_i/rx_mac_i/E[0]                               | uart_top_i/rx_mac_i/reset_n_reg |               12 |             34 |         2.83 |
+|  clk_IBUF_BUFG | uart_top_i/parser_i/msg_reg[msg_type][0]_1[0]          | uart_top_i/rx_mac_i/reset_n_reg |               12 |             46 |         3.83 |
+|  clk_IBUF_BUFG |                                                        | uart_top_i/rx_mac_i/reset_n_reg |               23 |             48 |         2.09 |
+|  clk_IBUF_BUFG | img_rgf_i/E[0]                                         | uart_top_i/rx_mac_i/reset_n_reg |               13 |             61 |         4.69 |
+|  clk_IBUF_BUFG | uart_top_i/rx_phy_i/FSM_onehot_state_reg[0][0]         | uart_top_i/rx_mac_i/reset_n_reg |               34 |            128 |         3.76 |
+|  clk_IBUF_BUFG | sequencer_i/buf_ctrl_i/rom_inc                         | img_rgf_i/img_ctrl_reg[start]_3 |              194 |            559 |         2.88 |
++----------------+--------------------------------------------------------+---------------------------------+------------------+----------------+--------------+
+
+

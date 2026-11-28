@@ -1,0 +1,18 @@
+# Vivado regenerates these; only lab_8.xpr and lab_8.srcs/ are kept
+*.cache/
+*.hw/
+*.runs/
+*.sim/
+*.gen/
+*.ip_user_files/
+.Xil/
+*.jou
+*.log
+*.str
+*.pb
+*.wdb
+*.backup.*
+xsim.dir/
+.DS_Store
+# the reports and logs in results/ are kept
+!results/**

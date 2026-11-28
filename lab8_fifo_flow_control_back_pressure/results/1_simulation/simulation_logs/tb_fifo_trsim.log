@@ -1,0 +1,66 @@
+                          SPV | Sapphire Verification
+                     TraceSim 1.5.0 r6 - Released 11/27/26
+           SPV and TraceSim are trademarks of Sapphire Verification.
+                                   spveda.com
+TraceSim: license acquired successfully.
+TraceSim: No newer eligible release is available.
+/Users/yuval/Projects/labs/lab_8/lab_8.srcs/sim_1/new/tx_mac/tx_mac_TB.sv:68:13: warning: initializing a static variable in a procedural context requires an explicit 'static' keyword [-Wexplicit-static]
+        int err = 0;
+            ^~~
+trsim: Native compilation succeeded; compiler=bundled TCC; wall=0.272660s; peak RSS=34684 KiB
+[                   0] FIFO_DRV.RESET: Reseting inputs
+[                   0] FIFO_MON.RUN_MONITOR: Starting fifo_monitor...
+[                   0] FIFO_SB.SB: Starting fifo scoreboard...
+[                   5] FIFO_DRV.PUSH: Pushing fifo with: 000000
+[                  25] FIFO_DRV.PUSH: Pushing fifo with: 000001
+[                  45] FIFO_DRV.PUSH: Pushing fifo with: 000002
+[                  65] FIFO_DRV.PUSH: Pushing fifo with: 000003
+[                  85] FIFO_DRV.PUSH: Pushing fifo with: 000004
+[                 105] FIFO_DRV.PUSH: Pushing fifo with: 000005
+[                 125] FIFO_DRV.PUSH: Pushing fifo with: 000006
+[                 145] FIFO_DRV.PUSH: Pushing fifo with: 000007
+[                 165] FIFO_DRV.PUSH: Pushing fifo with: 000008
+[                 185] FIFO_DRV.POP: Poping fifo
+[                 205] FIFO_DRV.POP: Poping fifo
+[                 225] FIFO_DRV.POP: Poping fifo
+[                 245] FIFO_DRV.POP: Poping fifo
+[                 265] FIFO_DRV.POP: Poping fifo
+[                 285] FIFO_DRV.POP: Poping fifo
+[                 305] FIFO_DRV.POP: Poping fifo
+[                 325] FIFO_DRV.POP: Poping fifo
+[                 345] FIFO_DRV.SET_AE_LEVLE: Set ae_level to:  1
+[                 355] FIFO_DRV.SET_AF_THRESH: Set af_thresh to:  6
+[                 365] FIFO_DRV.PUSH: Pushing fifo with: 000000
+[                 385] FIFO_DRV.PUSH: Pushing fifo with: 000001
+[                 405] FIFO_DRV.PUSH: Pushing fifo with: 000002
+[                 425] FIFO_DRV.PUSH: Pushing fifo with: 000003
+[                 445] FIFO_DRV.PUSH: Pushing fifo with: 000004
+[                 465] FIFO_DRV.PUSH: Pushing fifo with: 000005
+[                 485] FIFO_DRV.PUSH: Pushing fifo with: 000006
+[                 505] FIFO_DRV.PUSH: Pushing fifo with: 000007
+[                 525] FIFO_DRV.PUSH: Pushing fifo with: 000008
+[                 545] FIFO_DRV.CLEAR: Clearing fifo
+[                 565] FIFO_DRV.POP: Poping fifo
+[                 585] FIFO_DRV.POP: Poping fifo
+[                 605] FIFO_DRV.POP: Poping fifo
+[                 625] FIFO_DRV.PUSH: Pushing fifo with: 000000
+[                 645] FIFO_DRV.PUSH: Pushing fifo with: 000001
+[                 665] FIFO_DRV.PUSH: Pushing fifo with: 000002
+[                 685] FIFO_DRV.PUSH: Pushing fifo with: 000003
+[                 705] FIFO_DRV.PUSH: Pushing fifo with: 000004
+[                 725] FIFO_DRV.PUSH: Pushing fifo with: 000005
+[                 745] FIFO_DRV.PUSH: Pushing fifo with: 000006
+[                 765] FIFO_DRV.PUSH: Pushing fifo with: 000007
+[                 785] FIFO_DRV.PUSH: Pushing fifo with: 000008
+[                 805] FIFO_DRV.POP: Poping fifo
+[                 825] FIFO_DRV.POP: Poping fifo
+[                 845] FIFO_DRV.POP: Poping fifo
+[                 865] FIFO_DRV.POP: Poping fifo
+[                 885] FIFO_DRV.POP: Poping fifo
+[                 905] FIFO_DRV.POP: Poping fifo
+[                 925] FIFO_DRV.POP: Poping fifo
+[                 945] FIFO_DRV.POP: Poping fifo
+TraceSim Native simulated time: 975 ticks (1e-9s)
+TraceSim Native simulation wall: 0.058783s; CPU: 0.049642s
+TraceSim Native simulation speed: 1.65865e-05 simulated seconds/second
+trsim: Native simulation succeeded; compiler=bundled TCC; wall=0.653103s; peak RSS=34700 KiB

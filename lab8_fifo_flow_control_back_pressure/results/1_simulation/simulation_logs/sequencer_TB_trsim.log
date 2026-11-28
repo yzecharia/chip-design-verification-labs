@@ -1,0 +1,48 @@
+                          SPV | Sapphire Verification
+                     TraceSim 1.5.0 r6 - Released 11/27/26
+           SPV and TraceSim are trademarks of Sapphire Verification.
+                                   spveda.com
+TraceSim: license acquired successfully.
+TraceSim: No newer eligible release is available.
+/Users/yuval/Projects/labs/lab_8/lab_8.srcs/sim_1/new/tx_mac/tx_mac_TB.sv:68:13: warning: initializing a static variable in a procedural context requires an explicit 'static' keyword [-Wexplicit-static]
+        int err = 0;
+            ^~~
+trsim: Native compilation succeeded; compiler=bundled TCC; wall=0.278890s; peak RSS=34976 KiB
+reset begin
+[                   0] RGF_MON: Waiting for new CMD
+[                   0] RGF_MON: Waiting for new CMD
+[                  25] PARSER_DRV | WRITE_CMD | addr=000008 | data=000000001234
+[                  35] RGF_MON: WRITE_CMD
+[                  35] RGF_MON: Waiting for new CMD
+[                  35] T1 IMG write PASS
+[                  45] PARSER_DRV | WRITE_CMD | addr=010004 | data=000000005678
+[                  55] RGF_MON: WRITE_CMD
+[                  55] RGF_MON: Waiting for new CMD
+[                  55] T1 FIFO write PASS
+[                  75] PARSER_DRV | READ_CMD | addr=000004 | data=000000000000
+[                  85] RGF_MON: READ_CMD
+[                  85] RGF_MON: Waiting for new CMD
+[                  95] | TX_MON, captured msg = 7b520000042c5600aaaa2c560000007d
+[                  95] T2 read reply PASS
+[                 395] T2 rts PASS
+[                 455] | TX_MON, captured msg = 7b520000002c430000002c500000007d
+[                 455] T3 pixel 0 PASS
+[                 675] | TX_MON, captured msg = 7b520000002c430000012c500000017d
+[                 675] T3 pixel 1 PASS
+[                 895] | TX_MON, captured msg = 7b520000002c430000022c500000027d
+[                 895] T3 pixel 2 PASS
+[                1115] | TX_MON, captured msg = 7b520000002c430000032c500000037d
+[                1115] T3 pixel 3 PASS
+[                1335] | TX_MON, captured msg = 7b520000012c430000002c500000047d
+[                1335] T3 pixel 4 PASS
+[                1555] | TX_MON, captured msg = 7b520000012c430000012c500000057d
+[                1555] T3 pixel 5 PASS
+[                1775] | TX_MON, captured msg = 7b520000012c430000022c500000067d
+[                1775] T3 pixel 6 PASS
+[                1995] | TX_MON, captured msg = 7b520000012c430000032c500000077d
+[                1995] T3 pixel 7 PASS
+[                2295] TEST DONE
+TraceSim Native simulated time: 2295 ticks (1e-9s)
+TraceSim Native simulation wall: 0.055728s; CPU: 0.053222s
+TraceSim Native simulation speed: 4.11821e-05 simulated seconds/second
+trsim: Native simulation succeeded; compiler=bundled TCC; wall=0.615716s; peak RSS=34992 KiB

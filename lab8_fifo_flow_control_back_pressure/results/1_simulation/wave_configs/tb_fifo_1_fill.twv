@@ -1,0 +1,155 @@
+{
+ "path": "/Users/yuval/Projects/labs/lab_8/build/spv/behavioral/tb_fifo/tb_fifo.fst",
+ "t0": 0,
+ "t1": 190,
+ "cursor": 55,
+ "timescale": "1 ns",
+ "grid": true,
+ "snap": true,
+ "full_names": false,
+ "row_height": 22,
+ "markers": [
+  {
+   "name": "1",
+   "time": 55
+  },
+  {
+   "name": "2",
+   "time": 75
+  },
+  {
+   "name": "3",
+   "time": 95
+  },
+  {
+   "name": "4",
+   "time": 155
+  },
+  {
+   "name": "5",
+   "time": 165
+  }
+ ],
+ "signals": [
+  {
+   "name": "clk",
+   "path": "tb_fifo.clk",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 2594550271
+  },
+  {
+   "name": "push",
+   "path": "tb_fifo.dut.push",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 3013476351
+  },
+  {
+   "name": "pop",
+   "path": "tb_fifo.dut.pop",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 3013476351
+  },
+  {
+   "name": "clear",
+   "path": "tb_fifo.dut.clear",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 3013476351
+  },
+  {
+   "name": "wr_data",
+   "path": "tb_fifo.dut.wr_data",
+   "kind": "signal",
+   "radix": 1,
+   "expanded": false,
+   "color": 1556676607
+  },
+  {
+   "name": "rd_data",
+   "path": "tb_fifo.dut.rd_data",
+   "kind": "signal",
+   "radix": 1,
+   "expanded": false,
+   "color": 1556676607
+  },
+  {
+   "name": "ae_level",
+   "path": "tb_fifo.dut.ae_level",
+   "kind": "signal",
+   "radix": 3,
+   "expanded": false,
+   "color": 1810074367
+  },
+  {
+   "name": "af_thresh",
+   "path": "tb_fifo.dut.af_thresh",
+   "kind": "signal",
+   "radix": 3,
+   "expanded": false,
+   "color": 1810074367
+  },
+  {
+   "name": "mem_cnt",
+   "path": "tb_fifo.dut.mem_cnt",
+   "kind": "signal",
+   "radix": 3,
+   "expanded": false,
+   "color": 1810074367
+  },
+  {
+   "name": "empty",
+   "path": "tb_fifo.dut.empty",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 4289285631
+  },
+  {
+   "name": "almost_empty",
+   "path": "tb_fifo.dut.almost_empty",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 4289285631
+  },
+  {
+   "name": "half_full",
+   "path": "tb_fifo.dut.half_full",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 4289285631
+  },
+  {
+   "name": "almost_full",
+   "path": "tb_fifo.dut.almost_full",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 4289285631
+  },
+  {
+   "name": "full",
+   "path": "tb_fifo.dut.full",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 4289285631
+  },
+  {
+   "name": "internal_err",
+   "path": "tb_fifo.dut.internal_err",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 4284243199
+  }
+ ]
+}

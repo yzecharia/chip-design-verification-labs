@@ -1,0 +1,167 @@
+{
+ "path": "/Users/yuval/Projects/labs/lab_8/build/spv/behavioral/tb_chip_top/tb_chip_top.fst",
+ "t0": 32240,
+ "t1": 32360,
+ "cursor": 32265,
+ "timescale": "1 ns",
+ "grid": true,
+ "snap": true,
+ "full_names": false,
+ "row_height": 22,
+ "markers": [
+  {
+   "name": "1",
+   "time": 32265
+  },
+  {
+   "name": "2",
+   "time": 32275
+  },
+  {
+   "name": "3",
+   "time": 32285
+  },
+  {
+   "name": "4",
+   "time": 32325
+  }
+ ],
+ "signals": [
+  {
+   "name": "clk",
+   "path": "tb_chip_top.clk",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 2594550271
+  },
+  {
+   "name": "msg_done",
+   "path": "tb_chip_top.dut.msg_done",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 3013476351
+  },
+  {
+   "name": "cnt_pulse",
+   "path": "tb_chip_top.dut.cnt_pulse",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 1810074367
+  },
+  {
+   "name": "col_cnt",
+   "path": "tb_chip_top.dut.col_cnt",
+   "kind": "signal",
+   "radix": 3,
+   "expanded": false,
+   "color": 1810074367
+  },
+  {
+   "name": "busy_tx",
+   "path": "tb_chip_top.dut.busy_tx",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 4289285631
+  },
+  {
+   "name": "pop",
+   "path": "tb_chip_top.dut.pop",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 3013476351
+  },
+  {
+   "name": "seq_start",
+   "path": "tb_chip_top.dut.seq_start",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 3013476351
+  },
+  {
+   "name": "fifo_rd_data",
+   "path": "tb_chip_top.dut.fifo_rd_data",
+   "kind": "signal",
+   "radix": 1,
+   "expanded": false,
+   "color": 1556676607
+  },
+  {
+   "name": "rom_rdy",
+   "path": "tb_chip_top.dut.sequencer_i.rom_rdy",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 4289285631
+  },
+  {
+   "name": "load",
+   "path": "tb_chip_top.dut.load",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 3013476351
+  },
+  {
+   "name": "push",
+   "path": "tb_chip_top.dut.push",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 3013476351
+  },
+  {
+   "name": "rom_addr",
+   "path": "tb_chip_top.dut.rom_addr",
+   "kind": "signal",
+   "radix": 3,
+   "expanded": false,
+   "color": 1810074367
+  },
+  {
+   "name": "pixel",
+   "path": "tb_chip_top.dut.pixel",
+   "kind": "signal",
+   "radix": 1,
+   "expanded": false,
+   "color": 1556676607
+  },
+  {
+   "name": "mem_cnt",
+   "path": "tb_chip_top.dut.fifo_i.mem_cnt",
+   "kind": "signal",
+   "radix": 3,
+   "expanded": false,
+   "color": 1810074367
+  },
+  {
+   "name": "almost_empty",
+   "path": "tb_chip_top.dut.almost_empty",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 4289285631
+  },
+  {
+   "name": "almost_full",
+   "path": "tb_chip_top.dut.almost_full",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 4289285631
+  },
+  {
+   "name": "full",
+   "path": "tb_chip_top.dut.full",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 4289285631
+  }
+ ]
+}

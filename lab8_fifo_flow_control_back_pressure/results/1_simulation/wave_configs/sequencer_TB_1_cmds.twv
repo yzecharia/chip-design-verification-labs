@@ -1,0 +1,143 @@
+{
+ "path": "/Users/yuval/Projects/labs/lab_8/build/spv/behavioral/sequencer_TB/sequencer_TB.fst",
+ "t0": 15,
+ "t1": 330,
+ "cursor": 25,
+ "timescale": "1 ns",
+ "grid": true,
+ "snap": true,
+ "full_names": false,
+ "row_height": 22,
+ "markers": [
+  {
+   "name": "1",
+   "time": 25
+  },
+  {
+   "name": "2",
+   "time": 45
+  },
+  {
+   "name": "3",
+   "time": 75
+  },
+  {
+   "name": "4",
+   "time": 85
+  },
+  {
+   "name": "5",
+   "time": 295
+  },
+  {
+   "name": "6",
+   "time": 305
+  }
+ ],
+ "signals": [
+  {
+   "name": "clk",
+   "path": "sequencer_TB.clk",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 2594550271
+  },
+  {
+   "name": "cs",
+   "path": "sequencer_TB.img_bus.cs",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 3013476351
+  },
+  {
+   "name": "cs",
+   "path": "sequencer_TB.fifo_bus.cs",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 3013476351
+  },
+  {
+   "name": "wen",
+   "path": "sequencer_TB.img_bus.wen",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 3013476351
+  },
+  {
+   "name": "ren",
+   "path": "sequencer_TB.img_bus.ren",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 3013476351
+  },
+  {
+   "name": "addr",
+   "path": "sequencer_TB.img_bus.addr",
+   "kind": "signal",
+   "radix": 1,
+   "expanded": false,
+   "color": 1556676607
+  },
+  {
+   "name": "wdata",
+   "path": "sequencer_TB.img_bus.wdata",
+   "kind": "signal",
+   "radix": 1,
+   "expanded": false,
+   "color": 1556676607
+  },
+  {
+   "name": "rdata",
+   "path": "sequencer_TB.img_bus.rdata",
+   "kind": "signal",
+   "radix": 1,
+   "expanded": false,
+   "color": 1556676607
+  },
+  {
+   "name": "rd_reply",
+   "path": "sequencer_TB.dut.rd_reply",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 4289285631
+  },
+  {
+   "name": "rts",
+   "path": "sequencer_TB.side.rts",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 4287289599
+  },
+  {
+   "name": "seq_start",
+   "path": "sequencer_TB.side.seq_start",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 3013476351
+  },
+  {
+   "name": "busy_tx",
+   "path": "sequencer_TB.side.busy_tx",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 4289285631
+  },
+  {
+   "name": "msg_done",
+   "path": "sequencer_TB.side.msg_done",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 3013476351
+  }
+ ]
+}
