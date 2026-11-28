@@ -1,0 +1,18 @@
+                          SPV | Sapphire Verification
+                     TraceSim 1.5.0 r6 - Released 11/27/26
+           SPV and TraceSim are trademarks of Sapphire Verification.
+                                   spveda.com
+TraceSim: license acquired successfully.
+TraceSim: No newer eligible release is available.
+/Users/yuval/Projects/labs/lab_8/lab_8.srcs/sim_1/new/tx_mac/tx_mac_TB.sv:68:13: warning: initializing a static variable in a procedural context requires an explicit 'static' keyword [-Wexplicit-static]
+        int err = 0;
+            ^~~
+trsim: Native compilation succeeded; compiler=bundled TCC; wall=0.292238s; peak RSS=34724 KiB
+[                1175] T1 bytes in order PASS
+[                2875] T2 complete after CTS PASS
+[                4735] T3 waits for CTS PASS
+ [                4785], TEST DONE
+TraceSim Native simulated time: 4785 ticks (1e-9s)
+TraceSim Native simulation wall: 0.038167s; CPU: 0.034335s
+TraceSim Native simulation speed: 0.00012537 simulated seconds/second
+trsim: Native simulation succeeded; compiler=bundled TCC; wall=0.630864s; peak RSS=34772 KiB

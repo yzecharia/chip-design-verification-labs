@@ -1,0 +1,10 @@
+Class-based testbenches (driver, monitor, mailbox, scoreboard) with SVA properties, SPV TraceSim, SIM defines.
+tb_fifo        fifo                      scoreboard with a queue model, every flag and rd_data on every operation   0 errors  975 ns
+fifo_rgf_TB    fifo_rgf                  11 directed checks + 1 SVA                                                 0 errors  365 ns
+tb_img_rgf     img_rgf                   2 register reads compared with the expected struct                         0 errors  765 ns
+tx_mac_TB      tx_mac                    3 tests, sent bytes compared with the message + 1 SVA                      0 errors  4,785 ns
+sequencer_TB   sequencer                 12 checks + 3 SVA                                                          0 errors  2,295 ns
+tb_chip_top    chip_top (whole design)   scoreboard built from the .mem files: image transfer, cts, rts            0 errors  811,485 ns
+All 6 testbenches pass.
+tx_mac_TB: the property NO_START_ON_CTS is commented out, TraceSim does not support |=> (Err 1107). It passes in Vivado xsim.
+tb_img_rgf: its properties are commented out for the same reason.

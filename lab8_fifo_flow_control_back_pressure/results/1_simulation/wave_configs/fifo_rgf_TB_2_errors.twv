@@ -1,0 +1,135 @@
+{
+ "path": "/Users/yuval/Projects/labs/lab_8/build/spv/behavioral/fifo_rgf_TB/fifo_rgf_TB.fst",
+ "t0": 200,
+ "t1": 330,
+ "cursor": 215,
+ "timescale": "1 ns",
+ "grid": true,
+ "snap": true,
+ "full_names": false,
+ "row_height": 22,
+ "markers": [
+  {
+   "name": "1",
+   "time": 215
+  },
+  {
+   "name": "2",
+   "time": 225
+  },
+  {
+   "name": "3",
+   "time": 245
+  },
+  {
+   "name": "4",
+   "time": 265
+  },
+  {
+   "name": "5",
+   "time": 285
+  },
+  {
+   "name": "6",
+   "time": 305
+  }
+ ],
+ "signals": [
+  {
+   "name": "clk",
+   "path": "fifo_rgf_TB.clk",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 2594550271
+  },
+  {
+   "name": "cs",
+   "path": "fifo_rgf_TB.bus.cs",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 3013476351
+  },
+  {
+   "name": "wen",
+   "path": "fifo_rgf_TB.bus.wen",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 3013476351
+  },
+  {
+   "name": "ren",
+   "path": "fifo_rgf_TB.bus.ren",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 3013476351
+  },
+  {
+   "name": "addr",
+   "path": "fifo_rgf_TB.bus.addr",
+   "kind": "signal",
+   "radix": 1,
+   "expanded": false,
+   "color": 1556676607
+  },
+  {
+   "name": "wdata",
+   "path": "fifo_rgf_TB.bus.wdata",
+   "kind": "signal",
+   "radix": 1,
+   "expanded": false,
+   "color": 1556676607
+  },
+  {
+   "name": "rdata",
+   "path": "fifo_rgf_TB.bus.rdata",
+   "kind": "signal",
+   "radix": 1,
+   "expanded": false,
+   "color": 1556676607
+  },
+  {
+   "name": "levels_check",
+   "path": "fifo_rgf_TB.DUT.levels_check",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 4289285631
+  },
+  {
+   "name": "af_thresh",
+   "path": "fifo_rgf_TB.af_thresh",
+   "kind": "signal",
+   "radix": 3,
+   "expanded": false,
+   "color": 1810074367
+  },
+  {
+   "name": "ae_level",
+   "path": "fifo_rgf_TB.ae_level",
+   "kind": "signal",
+   "radix": 3,
+   "expanded": false,
+   "color": 1810074367
+  },
+  {
+   "name": "internal_err",
+   "path": "fifo_rgf_TB.internal_err",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 4284243199
+  },
+  {
+   "name": "fifo_err",
+   "path": "fifo_rgf_TB.DUT.fifo_err",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 4284243199
+  }
+ ]
+}

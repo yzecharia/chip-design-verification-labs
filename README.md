@@ -13,10 +13,12 @@ place-and-route, bitstream, and a test on a real **Digilent Nexys A7-100T** (Art
 | [Lab 5 – UART TRX controller](lab5_trx_controller/) | Lab 4's transmitter plus a UART receiver: a 16-byte `{R<ddd>,C<ddd>,V<ddd>}` message from the PC is parsed and its row, column and value shown on the display; `SW[15]` selects TX or RX | Rewrite in SystemVerilog (package, one defines file for the simulation and synthesis values), RX PHY with 16× oversampling and a 3-sample start-bit check, message FSM and parser, flip-flops counted from the RTL and compared with synthesis | 15 testbenches, one per module; 63 immediate assertions + 15 SVA properties, 0 errors; the three without assertions checked in the annotated waveforms | ✔ (photos; TX cases and terminal log from Lab 4) |
 | [Lab 6 – PWM controller for an RGB LED](lab6_pwm_rgb_led_controller/) | An sRGB pixel from the PC (`{Rddd,Gddd,Bddd}` over UART) or edited with the buttons lights `LED16` or `LED17` through gamma correction, CIE scaling and three 1024-slot PWM channels; the board sends the PWM values back to the PC | Gamma table mapped to Block RAM, Rec.601 CIE weights normalised to red as shifts and adds, the PWM size as a `chip_top` parameter (512 to 8192 slots), sequential binary→BCD for the 19-byte reply, flip-flops counted from the RTL and compared with synthesis | 17 testbenches, one per module; 91 immediate assertions + 10 SVA properties, 0 errors; `tb_seven_segment` checked in the annotated waveforms | ✔ (photos with the terminal lines) |
 | [Lab 7 – Control register files and a DDS for PWM](lab7_register_files_dds_pwm/) | Lab 6's LED controller controlled from the PC through four register files (`led_rgf`, `pwm_rgf`, `cnt_rgf`, `sys_rgf`): `{W…}` writes a register and `{R…}` reads it back over UART, and a DDS runs breath and rainbow patterns on `LED16` and `LED17` | Register files with a 24-bit address and 32-bit data, the register map kept in an Excel file, one interconnect that routes write, read and chip-select to each register file, DDS with a 512-entry sine table, software reset and enable, parameters and `generate` | 25 testbenches, one per module; 126 immediate assertions + 20 SVA properties, 0 errors | ✔ (photos; every write read back over UART, 0 problems in the log) |
+| [Lab 8 – FIFO with flow control back pressure](lab8_fifo_flow_control_back_pressure/) | A 256 × 256 RGB image in three Block RAM ROMs sent to the PC over UART at 1 Mbps, one pixel per 16-byte message, through an 8-deep FIFO; the PC starts the transfer and reads the status through two register files (`img_rgf`, `fifo_rgf`) | FIFO with almost-empty and almost-full thresholds set from a register, back pressure from the PC to the ROM counter with RTS and CTS, a `WAIT` state in `tx_mac`, a sequencer that pushes batches of four pixels, synchronous-read Block RAM, flip-flops counted from the RTL and compared with the routed netlist | 6 class-based testbenches (driver, monitor, mailbox, scoreboard) + 5 SVA properties, 0 errors, run on SPV TraceSim | ✔ (the received image matches the `.mem` files, 0 wrong pixels; runs from 1 to 12 Mbps) |
 
 ## Tools
 
 * **Vivado 2025.2** – xsim behavioral simulation, lint, elaboration, synthesis, implementation, bitstream
+* **SPV TraceSim and TraceWave** – behavioral simulation and waveforms, from Lab 8
 * **tio** – serial terminal on macOS for the UART board tests
 * **CoolTerm** – serial terminal on macOS that sends the Lab 5 and Lab 6 RX messages to the board
 
@@ -36,5 +38,5 @@ labN_<name>/
 The Vivado project files, build directories and bitstreams are not committed; the `.xdc`, sources and
 reports are everything needed to recreate the project.
 
-Lab 7 is the exception: it is kept as a Vivado project (`lab7.xpr` + `lab7.srcs/`), together with the scripts that
-write the sine table and run the board demo.
+Labs 7 and 8 are the exception: they are kept as Vivado projects (`.xpr` + `.srcs/`), together with the scripts that
+write the Lab 7 sine table and run the board tests.

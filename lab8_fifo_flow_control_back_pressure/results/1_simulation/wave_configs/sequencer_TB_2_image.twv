@@ -1,0 +1,167 @@
+{
+ "path": "/Users/yuval/Projects/labs/lab_8/build/spv/behavioral/sequencer_TB/sequencer_TB.fst",
+ "t0": 395,
+ "t1": 700,
+ "cursor": 405,
+ "timescale": "1 ns",
+ "grid": true,
+ "snap": true,
+ "full_names": false,
+ "row_height": 22,
+ "markers": [
+  {
+   "name": "1",
+   "time": 405
+  },
+  {
+   "name": "2",
+   "time": 415
+  },
+  {
+   "name": "3",
+   "time": 425
+  },
+  {
+   "name": "4",
+   "time": 445
+  },
+  {
+   "name": "5",
+   "time": 655
+  },
+  {
+   "name": "6",
+   "time": 665
+  }
+ ],
+ "signals": [
+  {
+   "name": "clk",
+   "path": "sequencer_TB.clk",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 2594550271
+  },
+  {
+   "name": "start_pulse",
+   "path": "sequencer_TB.side.start_pulse",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 3013476351
+  },
+  {
+   "name": "busy",
+   "path": "sequencer_TB.side.busy",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 4289285631
+  },
+  {
+   "name": "rts",
+   "path": "sequencer_TB.side.rts",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 4287289599
+  },
+  {
+   "name": "rom_addr",
+   "path": "sequencer_TB.side.rom_addr",
+   "kind": "signal",
+   "radix": 3,
+   "expanded": false,
+   "color": 1810074367
+  },
+  {
+   "name": "rom_rdy",
+   "path": "sequencer_TB.dut.rom_rdy",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 4289285631
+  },
+  {
+   "name": "load",
+   "path": "sequencer_TB.side.load",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 3013476351
+  },
+  {
+   "name": "push",
+   "path": "sequencer_TB.side.push",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 3013476351
+  },
+  {
+   "name": "col_sel",
+   "path": "sequencer_TB.side.col_sel",
+   "kind": "signal",
+   "radix": 3,
+   "expanded": false,
+   "color": 1810074367
+  },
+  {
+   "name": "pop",
+   "path": "sequencer_TB.side.pop",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 3013476351
+  },
+  {
+   "name": "seq_start",
+   "path": "sequencer_TB.side.seq_start",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 3013476351
+  },
+  {
+   "name": "busy_tx",
+   "path": "sequencer_TB.side.busy_tx",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 4289285631
+  },
+  {
+   "name": "msg_done",
+   "path": "sequencer_TB.side.msg_done",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 3013476351
+  },
+  {
+   "name": "cnt_pulse",
+   "path": "sequencer_TB.side.cnt_pulse",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 1810074367
+  },
+  {
+   "name": "col_cnt",
+   "path": "sequencer_TB.side.col_cnt",
+   "kind": "signal",
+   "radix": 3,
+   "expanded": false,
+   "color": 1810074367
+  },
+  {
+   "name": "row_cnt",
+   "path": "sequencer_TB.side.row_cnt",
+   "kind": "signal",
+   "radix": 3,
+   "expanded": false,
+   "color": 1810074367
+  }
+ ]
+}

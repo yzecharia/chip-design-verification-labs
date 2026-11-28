@@ -1,0 +1,131 @@
+                          SPV | Sapphire Verification
+                     TraceSim 1.5.0 r6 - Released 11/27/26
+           SPV and TraceSim are trademarks of Sapphire Verification.
+                                   spveda.com
+TraceSim: license acquired successfully.
+TraceSim: No newer eligible release is available.
+/Users/yuval/Projects/labs/lab_8/lab_8.srcs/sim_1/new/tx_mac/tx_mac_TB.sv:68:13: warning: initializing a static variable in a procedural context requires an explicit 'static' keyword [-Wexplicit-static]
+        int err = 0;
+            ^~~
+trsim: Native compilation succeeded; compiler=bundled TCC; wall=0.293698s; peak RSS=34640 KiB
+[                   0] TB_IMG_RGF: TASK reset_dut 
+[                   0] RGF_MON: Waiting for new CMD
+[                   5] IMG_RGF_NON_BUS_MON: Change in one of the signals detected..
+[                  25] TB_IMG_RGF: Driving start reg
+[                  25] RGF_DRV: WRITE_CMD | addr=0008 | wdata=00000001
+[                  35] RGF_MON: WRITE_CMD
+[                  35] RGF_MON: Waiting for new CMD
+[                  45] IMG_RGF_DRV: Drive cnt_pulse
+[                  45] IMG_RGF_NON_BUS_MON: Change in one of the signals detected..
+[                  55] IMG_RGF_NON_BUS_MON: Change in one of the signals detected..
+[                  65] IMG_RGF_DRV: Drive cnt_pulse
+[                  65] IMG_RGF_NON_BUS_MON: Change in one of the signals detected..
+[                  75] IMG_RGF_NON_BUS_MON: Change in one of the signals detected..
+[                  85] IMG_RGF_DRV: Drive cnt_pulse
+[                  85] IMG_RGF_NON_BUS_MON: Change in one of the signals detected..
+[                  95] IMG_RGF_NON_BUS_MON: Change in one of the signals detected..
+[                 105] IMG_RGF_DRV: Drive cnt_pulse
+[                 105] IMG_RGF_NON_BUS_MON: Change in one of the signals detected..
+[                 115] IMG_RGF_NON_BUS_MON: Change in one of the signals detected..
+[                 125] IMG_RGF_DRV: Drive cnt_pulse
+[                 125] IMG_RGF_NON_BUS_MON: Change in one of the signals detected..
+[                 135] IMG_RGF_NON_BUS_MON: Change in one of the signals detected..
+[                 145] IMG_RGF_DRV: Drive cnt_pulse
+[                 145] IMG_RGF_NON_BUS_MON: Change in one of the signals detected..
+[                 155] IMG_RGF_NON_BUS_MON: Change in one of the signals detected..
+[                 165] IMG_RGF_DRV: Drive cnt_pulse
+[                 165] IMG_RGF_NON_BUS_MON: Change in one of the signals detected..
+[                 175] IMG_RGF_NON_BUS_MON: Change in one of the signals detected..
+[                 185] IMG_RGF_DRV: Drive cnt_pulse
+[                 185] IMG_RGF_NON_BUS_MON: Change in one of the signals detected..
+[                 195] IMG_RGF_NON_BUS_MON: Change in one of the signals detected..
+[                 205] IMG_RGF_DRV: Drive cnt_pulse
+[                 205] IMG_RGF_NON_BUS_MON: Change in one of the signals detected..
+[                 215] IMG_RGF_NON_BUS_MON: Change in one of the signals detected..
+[                 225] IMG_RGF_DRV: Drive cnt_pulse
+[                 225] IMG_RGF_NON_BUS_MON: Change in one of the signals detected..
+[                 235] IMG_RGF_NON_BUS_MON: Change in one of the signals detected..
+[                 245] IMG_RGF_DRV: Drive cnt_pulse
+[                 245] IMG_RGF_NON_BUS_MON: Change in one of the signals detected..
+[                 255] IMG_RGF_NON_BUS_MON: Change in one of the signals detected..
+[                 265] IMG_RGF_DRV: Drive cnt_pulse
+[                 265] IMG_RGF_NON_BUS_MON: Change in one of the signals detected..
+[                 275] IMG_RGF_NON_BUS_MON: Change in one of the signals detected..
+[                 285] IMG_RGF_DRV: Drive cnt_pulse
+[                 285] IMG_RGF_NON_BUS_MON: Change in one of the signals detected..
+[                 295] IMG_RGF_NON_BUS_MON: Change in one of the signals detected..
+[                 305] IMG_RGF_DRV: Drive cnt_pulse
+[                 305] IMG_RGF_NON_BUS_MON: Change in one of the signals detected..
+[                 315] IMG_RGF_NON_BUS_MON: Change in one of the signals detected..
+[                 325] IMG_RGF_DRV: Drive cnt_pulse
+[                 325] IMG_RGF_NON_BUS_MON: Change in one of the signals detected..
+[                 335] IMG_RGF_NON_BUS_MON: Change in one of the signals detected..
+[                 345] IMG_RGF_DRV: Drive cnt_pulse
+[                 345] IMG_RGF_NON_BUS_MON: Change in one of the signals detected..
+[                 355] IMG_RGF_NON_BUS_MON: Change in one of the signals detected..
+[                 365] IMG_RGF_DRV: Drive cnt_pulse
+[                 365] IMG_RGF_NON_BUS_MON: Change in one of the signals detected..
+[                 375] IMG_RGF_NON_BUS_MON: Change in one of the signals detected..
+[                 385] IMG_RGF_DRV: Drive cnt_pulse
+[                 385] IMG_RGF_NON_BUS_MON: Change in one of the signals detected..
+[                 395] IMG_RGF_NON_BUS_MON: Change in one of the signals detected..
+[                 405] IMG_RGF_DRV: Drive cnt_pulse
+[                 405] IMG_RGF_NON_BUS_MON: Change in one of the signals detected..
+[                 415] IMG_RGF_NON_BUS_MON: Change in one of the signals detected..
+[                 425] IMG_RGF_DRV: Drive cnt_pulse
+[                 425] IMG_RGF_NON_BUS_MON: Change in one of the signals detected..
+[                 435] IMG_RGF_NON_BUS_MON: Change in one of the signals detected..
+[                 445] IMG_RGF_DRV: Drive cnt_pulse
+[                 445] IMG_RGF_NON_BUS_MON: Change in one of the signals detected..
+[                 455] IMG_RGF_NON_BUS_MON: Change in one of the signals detected..
+[                 465] IMG_RGF_DRV: Drive cnt_pulse
+[                 465] IMG_RGF_NON_BUS_MON: Change in one of the signals detected..
+[                 475] IMG_RGF_NON_BUS_MON: Change in one of the signals detected..
+[                 485] IMG_RGF_DRV: Drive cnt_pulse
+[                 485] IMG_RGF_NON_BUS_MON: Change in one of the signals detected..
+[                 495] IMG_RGF_NON_BUS_MON: Change in one of the signals detected..
+[                 505] IMG_RGF_DRV: Drive cnt_pulse
+[                 505] IMG_RGF_NON_BUS_MON: Change in one of the signals detected..
+[                 515] IMG_RGF_NON_BUS_MON: Change in one of the signals detected..
+[                 525] IMG_RGF_DRV: Drive cnt_pulse
+[                 525] IMG_RGF_NON_BUS_MON: Change in one of the signals detected..
+[                 535] IMG_RGF_NON_BUS_MON: Change in one of the signals detected..
+[                 545] RGF_DRV: READ_CMD | addr=0004
+[                 545] IMG_RGF_NON_BUS_MON: Change in one of the signals detected..
+[                 555] RGF_MON: READ_CMD
+[                 555] RGF_MON: Waiting for new CMD
+[                 555] IMG_RGF_NON_BUS_MON: Change in one of the signals detected..
+[                 555] TB_IMG_RGF: Driving start reg
+[                 565] RGF_DRV: WRITE_CMD | addr=0008 | wdata=00000001
+[                 565] IMG_RGF_NON_BUS_MON: Change in one of the signals detected..
+[                 575] RGF_MON: WRITE_CMD
+[                 575] RGF_MON: Waiting for new CMD
+[                 585] IMG_RGF_DRV: Drive cnt_pulse
+[                 585] IMG_RGF_NON_BUS_MON: Change in one of the signals detected..
+[                 595] IMG_RGF_NON_BUS_MON: Change in one of the signals detected..
+[                 605] IMG_RGF_DRV: Drive cnt_pulse
+[                 605] IMG_RGF_NON_BUS_MON: Change in one of the signals detected..
+[                 615] IMG_RGF_NON_BUS_MON: Change in one of the signals detected..
+[                 625] IMG_RGF_DRV: Drive cnt_pulse
+[                 625] IMG_RGF_NON_BUS_MON: Change in one of the signals detected..
+[                 635] IMG_RGF_NON_BUS_MON: Change in one of the signals detected..
+[                 645] IMG_RGF_DRV: Drive cnt_pulse
+[                 645] IMG_RGF_NON_BUS_MON: Change in one of the signals detected..
+[                 655] IMG_RGF_NON_BUS_MON: Change in one of the signals detected..
+[                 665] IMG_RGF_DRV: Drive cnt_pulse
+[                 665] IMG_RGF_NON_BUS_MON: Change in one of the signals detected..
+[                 675] IMG_RGF_NON_BUS_MON: Change in one of the signals detected..
+[                 685] IMG_RGF_DRV: Set fifo_internal_error to ON (1)
+[                 685] IMG_RGF_NON_BUS_MON: Change in one of the signals detected..
+[                 695] IMG_RGF_DRV: Set fifo_internal_error to OFF (0)
+[                 695] IMG_RGF_NON_BUS_MON: Change in one of the signals detected..
+[                 705] RGF_DRV: READ_CMD | addr=0004
+[                 705] IMG_RGF_NON_BUS_MON: Change in one of the signals detected..
+[                 715] RGF_MON: READ_CMD
+[                 715] RGF_MON: Waiting for new CMD
+[                 715] IMG_RGF_NON_BUS_MON: Change in one of the signals detected..
+[                 725] IMG_RGF_NON_BUS_MON: Change in one of the signals detected..
+TraceSim Native simulated time: 765 ticks (1e-9s)
+TraceSim Native simulation wall: 0.046882s; CPU: 0.043119s
+TraceSim Native simulation speed: 1.63177e-05 simulated seconds/second
+trsim: Native simulation succeeded; compiler=bundled TCC; wall=0.574432s; peak RSS=34660 KiB

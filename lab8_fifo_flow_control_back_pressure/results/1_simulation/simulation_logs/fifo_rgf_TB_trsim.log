@@ -1,0 +1,69 @@
+                          SPV | Sapphire Verification
+                     TraceSim 1.5.0 r6 - Released 11/27/26
+           SPV and TraceSim are trademarks of Sapphire Verification.
+                                   spveda.com
+TraceSim: license acquired successfully.
+TraceSim: Update status unavailable; licensed execution may continue.
+/Users/yuval/Projects/labs/lab_8/lab_8.srcs/sim_1/new/tx_mac/tx_mac_TB.sv:68:13: warning: initializing a static variable in a procedural context requires an explicit 'static' keyword [-Wexplicit-static]
+        int err = 0;
+            ^~~
+trsim: Native compilation succeeded; compiler=bundled TCC; wall=0.340200s; peak RSS=34592 KiB
+[                   0] RGF_MON: Waiting for new CMD
+[                  35] RGF_DRV: READ_CMD | addr=0004
+[                  45] RGF_MON: READ_CMD
+[                  45] RGF_MON: Waiting for new CMD
+[                  45] T1 levels reset Pass
+[                  55] RGF_DRV: READ_CMD | addr=000c
+[                  65] RGF_MON: READ_CMD
+[                  65] RGF_MON: Waiting for new CMD
+[                  65] T1 error reset Pass
+[                  75] RGF_DRV: READ_CMD | addr=0000
+[                  85] RGF_MON: READ_CMD
+[                  85] RGF_MON: Waiting for new CMD
+[                  85] T2 flags Pass
+[                  95] RGF_DRV: WRITE_CMD | addr=0004 | wdata=00000051
+[                 105] RGF_MON: WRITE_CMD
+[                 105] RGF_MON: Waiting for new CMD
+[                 115] RGF_DRV: READ_CMD | addr=0004
+[                 125] RGF_MON: READ_CMD
+[                 125] RGF_MON: Waiting for new CMD
+[                 125] T3 valid write Pass
+[                 135] RGF_DRV: WRITE_CMD | addr=0004 | wdata=00000033
+[                 145] RGF_MON: WRITE_CMD
+[                 145] RGF_MON: Waiting for new CMD
+[                 155] RGF_DRV: READ_CMD | addr=0004
+[                 165] RGF_MON: READ_CMD
+[                 165] RGF_MON: Waiting for new CMD
+[                 165] T4 reject af<=ae Pass
+[                 175] RGF_DRV: WRITE_CMD | addr=0004 | wdata=00000061
+[                 185] RGF_MON: WRITE_CMD
+[                 185] RGF_MON: Waiting for new CMD
+[                 195] RGF_DRV: READ_CMD | addr=0004
+[                 205] RGF_MON: READ_CMD
+[                 205] RGF_MON: Waiting for new CMD
+[                 205] T4 reject af too high Pass
+[                 225] RGF_DRV: READ_CMD | addr=000c
+[                 235] RGF_MON: READ_CMD
+[                 235] RGF_MON: Waiting for new CMD
+[                 235] T5 internal_err set Pass
+[                 245] RGF_DRV: READ_CMD | addr=000c
+[                 255] RGF_MON: READ_CMD
+[                 255] RGF_MON: Waiting for new CMD
+[                 255] T5 internal_err cleared Pass
+[                 265] RGF_DRV: READ_CMD | addr=0008
+[                 275] RGF_MON: READ_CMD
+[                 275] RGF_MON: Waiting for new CMD
+[                 275] T6 unmapped read returns 0 Pass
+[                 285] RGF_DRV: READ_CMD | addr=000c
+[                 295] RGF_MON: READ_CMD
+[                 295] RGF_MON: Waiting for new CMD
+[                 295] T6 addr_err set Pass
+[                 305] RGF_DRV: READ_CMD | addr=000c
+[                 315] RGF_MON: READ_CMD
+[                 315] RGF_MON: Waiting for new CMD
+[                 315] T6 addr_err cleared Pass
+ [                 365], TEST DONE
+TraceSim Native simulated time: 365 ticks (1e-9s)
+TraceSim Native simulation wall: 0.067085s; CPU: 0.055186s
+TraceSim Native simulation speed: 5.44082e-06 simulated seconds/second
+trsim: Native simulation succeeded; compiler=bundled TCC; wall=0.654577s; peak RSS=34608 KiB

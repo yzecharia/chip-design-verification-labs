@@ -1,0 +1,11 @@
+MODULE COMPARISON (each module of chip_top synthesized alone, out-of-context, no I/O buffers)
+  Module          Sub-modules                               LUTs    FFs  RAMB36
+  uart_top        rx_phy, rx_mac, parser, tx_mac, tx_phy     309    381       0
+  sequencer       buffer_control, msg_control                155     76       0
+  img_rgf         -                                           63     25       0
+  fifo_rgf        -                                           22     10       0
+  fifo            -                                           36     10       0
+  pixel_buffer    -                                           25     96       0
+  rgb_rom         ROM x3                                       0      0      48
+  Sum of modules (+2 flip-flops of the chip_top reset synchronizer)   610    600      48
+  Full design (synthesis / placed)                      477 / 497  947 / 947  48 / 48

@@ -1,0 +1,103 @@
+{
+ "path": "/Users/yuval/Projects/labs/lab_8/build/spv/behavioral/tx_mac_TB/tx_mac_TB.fst",
+ "t0": 30,
+ "t1": 240,
+ "cursor": 45,
+ "timescale": "1 ns",
+ "grid": true,
+ "snap": true,
+ "full_names": false,
+ "row_height": 22,
+ "markers": [
+  {
+   "name": "1",
+   "time": 45
+  },
+  {
+   "name": "2",
+   "time": 55
+  },
+  {
+   "name": "3",
+   "time": 115
+  },
+  {
+   "name": "4",
+   "time": 165
+  }
+ ],
+ "signals": [
+  {
+   "name": "clk",
+   "path": "tx_mac_TB.clk",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 2594550271
+  },
+  {
+   "name": "seq_start",
+   "path": "tx_mac_TB.seq_start",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 3013476351
+  },
+  {
+   "name": "cts",
+   "path": "tx_mac_TB.cts",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 4287289599
+  },
+  {
+   "name": "state",
+   "path": "tx_mac_TB.dut.state",
+   "kind": "signal",
+   "radix": 3,
+   "expanded": false,
+   "color": 1810074367
+  },
+  {
+   "name": "byte_cnt",
+   "path": "tx_mac_TB.dut.byte_cnt",
+   "kind": "signal",
+   "radix": 3,
+   "expanded": false,
+   "color": 1810074367
+  },
+  {
+   "name": "phy_msg",
+   "path": "tx_mac_TB.phy_msg",
+   "kind": "signal",
+   "radix": 1,
+   "expanded": false,
+   "color": 1556676607
+  },
+  {
+   "name": "phy_done",
+   "path": "tx_mac_TB.phy_done",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 3013476351
+  },
+  {
+   "name": "busy_tx",
+   "path": "tx_mac_TB.busy_tx",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 4289285631
+  },
+  {
+   "name": "msg_done",
+   "path": "tx_mac_TB.msg_done",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 3013476351
+  }
+ ]
+}

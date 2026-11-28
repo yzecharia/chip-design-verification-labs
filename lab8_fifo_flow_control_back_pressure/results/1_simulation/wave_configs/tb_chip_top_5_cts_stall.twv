@@ -1,0 +1,119 @@
+{
+ "path": "/Users/yuval/Projects/labs/lab_8/build/spv/behavioral/tb_chip_top/tb_chip_top.fst",
+ "t0": 337846,
+ "t1": 384385,
+ "cursor": 340846,
+ "timescale": "1 ns",
+ "grid": true,
+ "snap": true,
+ "full_names": false,
+ "row_height": 22,
+ "markers": [
+  {
+   "name": "1",
+   "time": 340846
+  },
+  {
+   "name": "2",
+   "time": 380846
+  }
+ ],
+ "signals": [
+  {
+   "name": "cts",
+   "path": "tb_chip_top.dut.cts",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 4287289599
+  },
+  {
+   "name": "cts_sync",
+   "path": "tb_chip_top.dut.uart_top_i.cts_sync",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 4287289599
+  },
+  {
+   "name": "state",
+   "path": "tb_chip_top.dut.uart_top_i.tx_mac_i.state",
+   "kind": "signal",
+   "radix": 3,
+   "expanded": false,
+   "color": 1810074367
+  },
+  {
+   "name": "tx",
+   "path": "tb_chip_top.dut.tx",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 4287289599
+  },
+  {
+   "name": "busy_tx",
+   "path": "tb_chip_top.dut.busy_tx",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 4289285631
+  },
+  {
+   "name": "pop",
+   "path": "tb_chip_top.dut.pop",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 3013476351
+  },
+  {
+   "name": "mem_cnt",
+   "path": "tb_chip_top.dut.fifo_i.mem_cnt",
+   "kind": "signal",
+   "radix": 3,
+   "expanded": false,
+   "color": 1810074367
+  },
+  {
+   "name": "almost_full",
+   "path": "tb_chip_top.dut.almost_full",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 4289285631
+  },
+  {
+   "name": "push",
+   "path": "tb_chip_top.dut.push",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 3013476351
+  },
+  {
+   "name": "rom_addr",
+   "path": "tb_chip_top.dut.rom_addr",
+   "kind": "signal",
+   "radix": 3,
+   "expanded": false,
+   "color": 1810074367
+  },
+  {
+   "name": "col_cnt",
+   "path": "tb_chip_top.dut.col_cnt",
+   "kind": "signal",
+   "radix": 3,
+   "expanded": false,
+   "color": 1810074367
+  },
+  {
+   "name": "row_cnt",
+   "path": "tb_chip_top.dut.row_cnt",
+   "kind": "signal",
+   "radix": 3,
+   "expanded": false,
+   "color": 1810074367
+  }
+ ]
+}
