@@ -1,0 +1,35 @@
+                                 █▀▀ █▀█    ▟▛
+                                 ▀▀█ █▀▀▜▙ ▟▛
+                                 ▀▀▀ ▀   ▜█▛
+                          SPV | Sapphire Verification
+                     TraceSim 1.6.0 r2 - Released 12/03/26
+           SPV and TraceSim are trademarks of Sapphire Verification.
+                                   spveda.com
+TraceSim: license acquired successfully.
+TraceSim: No newer eligible release is available.
+trsim: Native compilation succeeded; compiler=bundled TCC; wall=0.372937s; peak RSS=32876 KiB
+Time: 0 | TASK: Reset DUT
+Time: 0 | en=0 | baud_tick=0
+Time: 10 | TASK: Raise enable for 310 ns
+Time: 10 | en=1 | baud_tick=0
+Time: 315 | en=1 | baud_tick=1
+Time: 320 | TASK: Lower enable
+Time: 320 | en=0 | baud_tick=1
+Time: 325 | en=0 | baud_tick=0
+Time: 330 | TASK: Raise enable for 160 ns
+Time: 330 | en=1 | baud_tick=0
+Time: 490 | TASK: Lower enable
+Time: 490 | en=0 | baud_tick=0
+Time: 500 | Reset mid en
+Time: 500 | TASK: Raise enable for 160 ns
+Time: 500 | en=1 | baud_tick=0
+Time: 660 | TASK: Reset DUT
+Time: 670 | TASK: Raise enable for 310 ns
+Time: 975 | en=1 | baud_tick=1
+Time: 980 | TASK: Lower enable
+Time: 980 | en=0 | baud_tick=1
+Time: 985 | en=0 | baud_tick=0
+TraceSim Native simulated time: 990 ticks (1e-9s)
+TraceSim Native simulation wall: 0.065296s; CPU: 0.045931s
+TraceSim Native simulation speed: 1.51617e-05 simulated seconds/second
+trsim: Native simulation succeeded; compiler=bundled TCC; wall=0.714515s; peak RSS=32832 KiB

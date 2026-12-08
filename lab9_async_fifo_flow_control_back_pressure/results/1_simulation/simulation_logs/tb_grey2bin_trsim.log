@@ -1,0 +1,46 @@
+                                 █▀▀ █▀█    ▟▛
+                                 ▀▀█ █▀▀▜▙ ▟▛
+                                 ▀▀▀ ▀   ▜█▛
+                          SPV | Sapphire Verification
+                     TraceSim 1.6.0 r2 - Released 12/03/26
+           SPV and TraceSim are trademarks of Sapphire Verification.
+                                   spveda.com
+TraceSim: license acquired successfully.
+TraceSim: No newer eligible release is available.
+trsim: Native compilation succeeded; compiler=bundled TCC; wall=0.321702s; peak RSS=32788 KiB
+[                   5] grey_in=00000 | bin_out=00000
+[                  15] grey_in=00001 | bin_out=00001
+[                  25] grey_in=00011 | bin_out=00010
+[                  35] grey_in=00010 | bin_out=00011
+[                  45] grey_in=00110 | bin_out=00100
+[                  55] grey_in=00111 | bin_out=00101
+[                  65] grey_in=00101 | bin_out=00110
+[                  75] grey_in=00100 | bin_out=00111
+[                  85] grey_in=01100 | bin_out=01000
+[                  95] grey_in=01101 | bin_out=01001
+[                 105] grey_in=01111 | bin_out=01010
+[                 115] grey_in=01110 | bin_out=01011
+[                 125] grey_in=01010 | bin_out=01100
+[                 135] grey_in=01011 | bin_out=01101
+[                 145] grey_in=01001 | bin_out=01110
+[                 155] grey_in=01000 | bin_out=01111
+[                 165] grey_in=11000 | bin_out=10000
+[                 175] grey_in=11001 | bin_out=10001
+[                 185] grey_in=11011 | bin_out=10010
+[                 195] grey_in=11010 | bin_out=10011
+[                 205] grey_in=11110 | bin_out=10100
+[                 215] grey_in=11111 | bin_out=10101
+[                 225] grey_in=11101 | bin_out=10110
+[                 235] grey_in=11100 | bin_out=10111
+[                 245] grey_in=10100 | bin_out=11000
+[                 255] grey_in=10101 | bin_out=11001
+[                 265] grey_in=10111 | bin_out=11010
+[                 275] grey_in=10110 | bin_out=11011
+[                 285] grey_in=10010 | bin_out=11100
+[                 295] grey_in=10011 | bin_out=11101
+[                 305] grey_in=10001 | bin_out=11110
+[                 315] grey_in=10000 | bin_out=11111
+TraceSim Native simulated time: 315 ticks (1e-9s)
+TraceSim Native simulation wall: 0.026896s; CPU: 0.024344s
+TraceSim Native simulation speed: 1.17118e-05 simulated seconds/second
+trsim: Native simulation succeeded; compiler=bundled TCC; wall=0.606930s; peak RSS=32744 KiB

@@ -1,0 +1,38 @@
+MODULE COMPARISON (each module synthesized alone, out-of-context, no I/O buffers)
+  Module                 LUTs    FFs  CARRY4   Levels   Delay (ns)*
+  comb_synchronizer         2      3       0        -             -
+  handshake                 8      9       0        -             -
+  pulse_sync                4      4       0        -             -
+  reset_sync                1      2       0        -             -
+  synchronizer              1     10       0        -             -
+  ROM                       0      0       0        -             -
+  async_fifo_top           46     40       0        2         2.926
+  bin2grey                  4      0       0        1          2.07
+  grey2bin                  4      0       0        1          2.07
+  mem_1r1w                 25      0       0        2         2.642
+  rclk_block               19      7       0        3         3.547
+  wclk_block               21      8       0        3         3.506
+  baud_gen                 13      7       0        -             -
+  buffer_control            8      5       0        1          2.07
+  cdc_r2w_cluster           2      3       0        -             -
+  cdc_w2r_cluster           3     12       0        -             -
+  chip_top_2clk           699    545      39        -             -
+  classifer                 3     75       0        -             -
+  fifo                     23     10       0        2         2.643
+  fifo_rgf                 23     11       0        3         3.781
+  img_rgf                  75     26       0        3         3.794
+  msg_control              65      0       0        1          2.07
+  parser                  172      0      31        7         7.981
+  parser_cluster          175     59      31        8         8.242
+  pixel_buffer             25     96       0        1          2.07
+  rgb_rom                   0      0       0        -             -
+  rom_counter               3     17       4        -             -
+  rx_mac                  147    137       0        -             -
+  rx_phy                   31     23       0        -             -
+  sequencer               158     57       0        2         3.159
+  tx_mac                   44    135       0        1          2.07
+  tx_phy                   32     21       0        -             -
+  uart_top                261    318       0        0         0.973
+  write_path               71    118       8        -             -
+  * longest input-to-output path after synthesis (estimate, before placement)
+  Reports: utilization_<module>.rpt, longest_path_<module>.rpt; schematics: ooc_<module>.pdf

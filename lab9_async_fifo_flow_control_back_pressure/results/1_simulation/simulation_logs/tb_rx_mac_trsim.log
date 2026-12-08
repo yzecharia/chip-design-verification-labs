@@ -1,0 +1,40 @@
+                                 █▀▀ █▀█    ▟▛
+                                 ▀▀█ █▀▀▜▙ ▟▛
+                                 ▀▀▀ ▀   ▜█▛
+                          SPV | Sapphire Verification
+                     TraceSim 1.6.0 r2 - Released 12/03/26
+           SPV and TraceSim are trademarks of Sapphire Verification.
+                                   spveda.com
+TraceSim: license acquired successfully.
+TraceSim: No newer eligible release is available.
+trsim: Native compilation succeeded; compiler=bundled TCC; wall=0.335911s; peak RSS=32976 KiB
+Time: 0 | TASK: Reset DUT
+Time: 10 | Scenario 1 - color message
+Time: 10 | TASK: Send 16 bytes
+Time: 350 | PASS: color message
+Time: 350 | Scenario 2 - write message
+Time: 350 | TASK: Send 16 bytes
+Time: 690 | PASS: write message
+Time: 690 | Scenario 3 - read command
+Time: 690 | TASK: Send 6 bytes
+Time: 830 | PASS: read command
+Time: 830 | Scenario 4 - broken message
+Time: 830 | TASK: Send 15 bytes
+Time: 1150 | PASS: broken message dropped
+Time: 1150 | TASK: Send 16 bytes
+Time: 1490 | PASS: message after a broken one
+Time: 1490 | Scenario 5 - restart in the middle
+Time: 1490 | TASK: Send 5 bytes
+Time: 1610 | TASK: Send 16 bytes
+Time: 1950 | PASS: message restarted by {
+Time: 1950 | Scenario 6 - fourth group
+Time: 1950 | TASK: Send 15 bytes
+Time: 2270 | TASK: Send 6 bytes
+Time: 2410 | PASS: fourth group rejected
+Time: 2410 | TASK: Send 16 bytes
+Time: 2750 | PASS: message after a fourth group
+TEST PASSED
+TraceSim Native simulated time: 2750 ticks (1e-9s)
+TraceSim Native simulation wall: 0.033875s; CPU: 0.030451s
+TraceSim Native simulation speed: 8.11814e-05 simulated seconds/second
+trsim: Native simulation succeeded; compiler=bundled TCC; wall=0.664993s; peak RSS=32932 KiB

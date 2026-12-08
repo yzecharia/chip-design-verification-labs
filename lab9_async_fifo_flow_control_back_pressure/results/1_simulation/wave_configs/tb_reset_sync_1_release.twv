@@ -1,0 +1,67 @@
+{
+ "path": "/Users/yuval/Projects/labs/lab_9_async_fifo/build/spv/behavioral/tb_reset_sync/tb_reset_sync.fst",
+ "t0": 0,
+ "t1": 65,
+ "cursor": 15,
+ "timescale": "1 ns",
+ "grid": true,
+ "snap": true,
+ "full_names": false,
+ "row_height": 22,
+ "markers": [
+  {
+   "name": "1",
+   "time": 15
+  },
+  {
+   "name": "2",
+   "time": 25
+  },
+  {
+   "name": "3",
+   "time": 35
+  }
+ ],
+ "signals": [
+  {
+   "name": "clk",
+   "path": "tb_reset_sync.clk",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 2594550271
+  },
+  {
+   "name": "cpu_reset_n",
+   "path": "tb_reset_sync.cpu_reset_n",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 3013476351
+  },
+  {
+   "name": "meta",
+   "path": "tb_reset_sync.dut.meta",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 3013476351
+  },
+  {
+   "name": "sync",
+   "path": "tb_reset_sync.dut.sync",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 3013476351
+  },
+  {
+   "name": "reset_n_sync",
+   "path": "tb_reset_sync.reset_n_sync",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 3013476351
+  }
+ ]
+}

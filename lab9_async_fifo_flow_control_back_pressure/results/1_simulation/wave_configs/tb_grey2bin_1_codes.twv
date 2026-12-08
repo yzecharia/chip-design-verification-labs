@@ -1,0 +1,43 @@
+{
+ "path": "/Users/yuval/Projects/labs/lab_9_async_fifo/build/spv/behavioral/tb_grey2bin/tb_grey2bin.fst",
+ "t0": 0,
+ "t1": 170,
+ "cursor": 85,
+ "timescale": "1 ns",
+ "grid": true,
+ "snap": true,
+ "full_names": false,
+ "row_height": 22,
+ "markers": [
+  {
+   "name": "1",
+   "time": 85
+  }
+ ],
+ "signals": [
+  {
+   "name": "clk",
+   "path": "tb_grey2bin.clk",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 2594550271
+  },
+  {
+   "name": "grey_in",
+   "path": "tb_grey2bin.grey_in",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 1556676607
+  },
+  {
+   "name": "bin_out",
+   "path": "tb_grey2bin.bin_out",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 1556676607
+  }
+ ]
+}

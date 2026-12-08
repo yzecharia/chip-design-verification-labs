@@ -1,0 +1,589 @@
+
+*** Running vivado
+    with args -log chip_top.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source chip_top.tcl
+
+
+****** Vivado v2025.2 (64-bit)
+  **** SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+  **** IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+  **** SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+  **** Start of session at: Mon Dec  7 12:17:28 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source chip_top.tcl -notrace
+create_project: Time (s): cpu = 00:00:16 ; elapsed = 00:00:08 . Memory (MB): peak = 2194.133 ; gain = 115.273 ; free physical = 3294 ; free virtual = 7714
+Command: read_checkpoint -auto_incremental -incremental /Users/yuval/Projects/labs/lab_9_async_fifo/build/vivado/lab_9_async_fifo.srcs/utils_1/imports/synth_chip_top/chip_top.dcp
+INFO: [Vivado 12-5825] Read reference checkpoint from /Users/yuval/Projects/labs/lab_9_async_fifo/build/vivado/lab_9_async_fifo.srcs/utils_1/imports/synth_chip_top/chip_top.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top chip_top -part xc7a100tcsg324-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Device 21-403] Loading part xc7a100tcsg324-1
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 1161
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:07 ; elapsed = 00:00:12 . Memory (MB): peak = 2898.551 ; gain = 484.094 ; free physical = 2638 ; free virtual = 6792
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'chip_top' [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/chip_top.sv:5]
+INFO: [Synth 8-6157] synthesizing module 'chip_top_2clk' [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/chip_top_2clk.sv:5]
+INFO: [Synth 8-6157] synthesizing module 'uart_if' [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/uart_if.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'uart_if' (0#1) [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/uart_if.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'rgf_bus_if' [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/rgf_bus_if.sv:1]
+WARNING: [Synth 8-2898] ignoring clocking declaration [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/rgf_bus_if.sv:7]
+WARNING: [Synth 8-2898] ignoring clocking declaration [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/rgf_bus_if.sv:13]
+INFO: [Synth 8-6155] done synthesizing module 'rgf_bus_if' (0#1) [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/rgf_bus_if.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'rgf_bus_if' [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/rgf_bus_if.sv:1]
+WARNING: [Synth 8-2898] ignoring clocking declaration [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/rgf_bus_if.sv:7]
+WARNING: [Synth 8-2898] ignoring clocking declaration [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/rgf_bus_if.sv:13]
+INFO: [Synth 8-6155] done synthesizing module 'rgf_bus_if' (0#1) [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/rgf_bus_if.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'reset_sync' [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/CDC/reset_sync.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'reset_sync' (0#1) [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/CDC/reset_sync.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'uart_top' [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/uart_top.sv:8]
+INFO: [Synth 8-6157] synthesizing module 'rx_phy' [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/rx_phy.sv:4]
+INFO: [Synth 8-6157] synthesizing module 'baud_gen' [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/baud_gen.sv:2]
+	Parameter BAUD_RATE bound to: 16000000 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'baud_gen' (0#1) [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/baud_gen.sv:2]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/rx_phy.sv:64]
+INFO: [Synth 8-226] default block is never used [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/rx_phy.sv:64]
+INFO: [Synth 8-6155] done synthesizing module 'rx_phy' (0#1) [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/rx_phy.sv:4]
+INFO: [Synth 8-6157] synthesizing module 'rx_mac' [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/rx_mac.sv:3]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/rx_mac.sv:51]
+INFO: [Synth 8-226] default block is never used [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/rx_mac.sv:51]
+INFO: [Synth 8-6155] done synthesizing module 'rx_mac' (0#1) [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/rx_mac.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'tx_phy' [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/tx_phy.sv:4]
+INFO: [Synth 8-6157] synthesizing module 'baud_gen__parameterized0' [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/baud_gen.sv:2]
+	Parameter BAUD_RATE bound to: 1000000 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'baud_gen__parameterized0' (0#1) [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/baud_gen.sv:2]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/tx_phy.sv:52]
+INFO: [Synth 8-226] default block is never used [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/tx_phy.sv:52]
+INFO: [Synth 8-6155] done synthesizing module 'tx_phy' (0#1) [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/tx_phy.sv:4]
+INFO: [Synth 8-6157] synthesizing module 'tx_mac' [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/tx_mac.sv:2]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/tx_mac.sv:37]
+INFO: [Synth 8-6155] done synthesizing module 'tx_mac' (0#1) [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/tx_mac.sv:2]
+INFO: [Synth 8-6155] done synthesizing module 'uart_top' (0#1) [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/uart_top.sv:8]
+INFO: [Synth 8-6157] synthesizing module 'parser_cluster' [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/parser_cluster.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'parser' [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/parser.sv:3]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/parser.sv:85]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/parser.sv:98]
+INFO: [Synth 8-6155] done synthesizing module 'parser' (0#1) [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/parser.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'classifer' [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/classifier.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'classifer' (0#1) [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/classifier.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'parser_cluster' (0#1) [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/parser_cluster.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'sequencer' [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/sequencer.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'msg_control' [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/msg_control.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'msg_control' (0#1) [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/msg_control.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'sequencer' (0#1) [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/sequencer.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'img_rgf' [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/img_rgf.sv:3]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/img_rgf.sv:50]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/img_rgf.sv:128]
+INFO: [Synth 8-6155] done synthesizing module 'img_rgf' (0#1) [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/img_rgf.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'fifo_rgf' [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/fifo_rgf.sv:3]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/fifo_rgf.sv:26]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/fifo_rgf.sv:87]
+INFO: [Synth 8-6155] done synthesizing module 'fifo_rgf' (0#1) [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/fifo_rgf.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'write_path' [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/write_path.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'rom_counter' [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/rom_counter.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'rom_counter' (0#1) [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/rom_counter.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'buffer_control' [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/buffer_control.sv:2]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/buffer_control.sv:32]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/buffer_control.sv:57]
+INFO: [Synth 8-6155] done synthesizing module 'buffer_control' (0#1) [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/buffer_control.sv:2]
+INFO: [Synth 8-6157] synthesizing module 'rgb_rom' [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/rgb_rom.sv:4]
+INFO: [Synth 8-6157] synthesizing module 'ROM' [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/ROM.sv:3]
+	Parameter WIDTH bound to: 32 - type: integer 
+	Parameter DEPTH bound to: 16384 - type: integer 
+	Parameter ADDR_W bound to: 15 - type: integer 
+	Parameter MEM_FILE bound to: blue_hex.mem - type: string 
+INFO: [Synth 8-3876] $readmem data file 'blue_hex.mem' is read successfully [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/ROM.sv:18]
+INFO: [Synth 8-6155] done synthesizing module 'ROM' (0#1) [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/ROM.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'ROM__parameterized0' [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/ROM.sv:3]
+	Parameter WIDTH bound to: 32 - type: integer 
+	Parameter DEPTH bound to: 16384 - type: integer 
+	Parameter ADDR_W bound to: 15 - type: integer 
+	Parameter MEM_FILE bound to: green_hex.mem - type: string 
+INFO: [Synth 8-3876] $readmem data file 'green_hex.mem' is read successfully [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/ROM.sv:18]
+INFO: [Synth 8-6155] done synthesizing module 'ROM__parameterized0' (0#1) [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/ROM.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'ROM__parameterized1' [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/ROM.sv:3]
+	Parameter WIDTH bound to: 32 - type: integer 
+	Parameter DEPTH bound to: 16384 - type: integer 
+	Parameter ADDR_W bound to: 15 - type: integer 
+	Parameter MEM_FILE bound to: red_hex.mem - type: string 
+INFO: [Synth 8-3876] $readmem data file 'red_hex.mem' is read successfully [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/ROM.sv:18]
+INFO: [Synth 8-6155] done synthesizing module 'ROM__parameterized1' (0#1) [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/ROM.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'rgb_rom' (0#1) [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/rgb_rom.sv:4]
+INFO: [Synth 8-6157] synthesizing module 'pixel_buffer' [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/pixel_buffer.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'pixel_buffer' (0#1) [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/pixel_buffer.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'write_path' (0#1) [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/write_path.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'async_fifo_top' [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/async_fifo/async_fifo_top.sv:2]
+INFO: [Synth 8-6157] synthesizing module 'mem_1r1w' [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/async_fifo/mem_1r1w.sv:2]
+	Parameter MEM_WIDTH bound to: 24 - type: integer 
+	Parameter MEM_DEPTH bound to: 8 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'mem_1r1w' (0#1) [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/async_fifo/mem_1r1w.sv:2]
+INFO: [Synth 8-6157] synthesizing module 'handshake' [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/CDC/handshake.sv:2]
+INFO: [Synth 8-6157] synthesizing module 'synchronizer' [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/CDC/synchronzier.sv:2]
+	Parameter WIDTH bound to: 1 - type: integer 
+	Parameter RESET_VAL bound to: 0 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'synchronizer' (0#1) [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/CDC/synchronzier.sv:2]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/CDC/handshake.sv:50]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/CDC/handshake.sv:74]
+INFO: [Synth 8-226] default block is never used [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/CDC/handshake.sv:74]
+INFO: [Synth 8-6155] done synthesizing module 'handshake' (0#1) [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/CDC/handshake.sv:2]
+INFO: [Synth 8-6157] synthesizing module 'wclk_block' [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/async_fifo/wclk_block.sv:2]
+	Parameter ADDR_WIDTH bound to: 3 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'grey2bin' [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/async_fifo/grey2bin.sv:2]
+	Parameter WIDTH bound to: 4 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'grey2bin' (0#1) [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/async_fifo/grey2bin.sv:2]
+INFO: [Synth 8-6157] synthesizing module 'bin2grey' [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/async_fifo/bin2grey.sv:2]
+	Parameter WIDTH bound to: 4 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bin2grey' (0#1) [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/async_fifo/bin2grey.sv:2]
+INFO: [Synth 8-6155] done synthesizing module 'wclk_block' (0#1) [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/async_fifo/wclk_block.sv:2]
+INFO: [Synth 8-6157] synthesizing module 'synchronizer__parameterized0' [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/CDC/synchronzier.sv:2]
+	Parameter WIDTH bound to: 4 - type: integer 
+	Parameter RESET_VAL bound to: 4'b0000 
+INFO: [Synth 8-6155] done synthesizing module 'synchronizer__parameterized0' (0#1) [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/CDC/synchronzier.sv:2]
+INFO: [Synth 8-6157] synthesizing module 'rclk_block' [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/async_fifo/rclk_block.sv:2]
+	Parameter ADDR_WIDTH bound to: 3 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'rclk_block' (0#1) [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/async_fifo/rclk_block.sv:2]
+INFO: [Synth 8-6155] done synthesizing module 'async_fifo_top' (0#1) [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/async_fifo/async_fifo_top.sv:2]
+INFO: [Synth 8-6157] synthesizing module 'cdc_w2r_cluster' [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/cdc_w2r_cluster.sv:9]
+INFO: [Synth 8-6157] synthesizing module 'comb_synchronizer' [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/CDC/comb_synchronizer.sv:2]
+	Parameter RESET_VAL bound to: 1'b0 
+INFO: [Synth 8-6155] done synthesizing module 'comb_synchronizer' (0#1) [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/CDC/comb_synchronizer.sv:2]
+INFO: [Synth 8-6155] done synthesizing module 'cdc_w2r_cluster' (0#1) [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/cdc_w2r_cluster.sv:9]
+INFO: [Synth 8-6157] synthesizing module 'cdc_r2w_cluster' [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/cdc_r2w_cluster.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'comb_synchronizer__parameterized0' [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/CDC/comb_synchronizer.sv:2]
+	Parameter RESET_VAL bound to: 1 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'synchronizer__parameterized1' [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/CDC/synchronzier.sv:2]
+	Parameter WIDTH bound to: 1 - type: integer 
+	Parameter RESET_VAL bound to: 1 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'synchronizer__parameterized1' (0#1) [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/CDC/synchronzier.sv:2]
+INFO: [Synth 8-6155] done synthesizing module 'comb_synchronizer__parameterized0' (0#1) [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/CDC/comb_synchronizer.sv:2]
+INFO: [Synth 8-6155] done synthesizing module 'cdc_r2w_cluster' (0#1) [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/cdc_r2w_cluster.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'chip_top_2clk' (0#1) [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/chip_top_2clk.sv:5]
+INFO: [Synth 8-6155] done synthesizing module 'chip_top' (0#1) [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/sources_1/new/chip_top.sv:5]
+WARNING: [Synth 8-7129] Port addr[14] in module ROM__parameterized1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[14] in module ROM__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[14] in module ROM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fifo_if\.wdata[31] in module fifo_rgf is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fifo_if\.wdata[30] in module fifo_rgf is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fifo_if\.wdata[29] in module fifo_rgf is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fifo_if\.wdata[28] in module fifo_rgf is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fifo_if\.wdata[27] in module fifo_rgf is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fifo_if\.wdata[26] in module fifo_rgf is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fifo_if\.wdata[25] in module fifo_rgf is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fifo_if\.wdata[24] in module fifo_rgf is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fifo_if\.wdata[23] in module fifo_rgf is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fifo_if\.wdata[22] in module fifo_rgf is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fifo_if\.wdata[21] in module fifo_rgf is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fifo_if\.wdata[20] in module fifo_rgf is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fifo_if\.wdata[19] in module fifo_rgf is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fifo_if\.wdata[18] in module fifo_rgf is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fifo_if\.wdata[17] in module fifo_rgf is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fifo_if\.wdata[16] in module fifo_rgf is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fifo_if\.wdata[15] in module fifo_rgf is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fifo_if\.wdata[14] in module fifo_rgf is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fifo_if\.wdata[13] in module fifo_rgf is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fifo_if\.wdata[12] in module fifo_rgf is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fifo_if\.wdata[11] in module fifo_rgf is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fifo_if\.wdata[10] in module fifo_rgf is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fifo_if\.wdata[9] in module fifo_rgf is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fifo_if\.wdata[8] in module fifo_rgf is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fifo_if\.clk in module fifo_rgf is either unconnected or has no load
+WARNING: [Synth 8-7129] Port img_if\.wdata[31] in module img_rgf is either unconnected or has no load
+WARNING: [Synth 8-7129] Port img_if\.wdata[30] in module img_rgf is either unconnected or has no load
+WARNING: [Synth 8-7129] Port img_if\.wdata[29] in module img_rgf is either unconnected or has no load
+WARNING: [Synth 8-7129] Port img_if\.wdata[28] in module img_rgf is either unconnected or has no load
+WARNING: [Synth 8-7129] Port img_if\.wdata[27] in module img_rgf is either unconnected or has no load
+WARNING: [Synth 8-7129] Port img_if\.wdata[26] in module img_rgf is either unconnected or has no load
+WARNING: [Synth 8-7129] Port img_if\.wdata[25] in module img_rgf is either unconnected or has no load
+WARNING: [Synth 8-7129] Port img_if\.wdata[24] in module img_rgf is either unconnected or has no load
+WARNING: [Synth 8-7129] Port img_if\.wdata[23] in module img_rgf is either unconnected or has no load
+WARNING: [Synth 8-7129] Port img_if\.wdata[22] in module img_rgf is either unconnected or has no load
+WARNING: [Synth 8-7129] Port img_if\.wdata[21] in module img_rgf is either unconnected or has no load
+WARNING: [Synth 8-7129] Port img_if\.wdata[20] in module img_rgf is either unconnected or has no load
+WARNING: [Synth 8-7129] Port img_if\.wdata[19] in module img_rgf is either unconnected or has no load
+WARNING: [Synth 8-7129] Port img_if\.wdata[18] in module img_rgf is either unconnected or has no load
+WARNING: [Synth 8-7129] Port img_if\.wdata[17] in module img_rgf is either unconnected or has no load
+WARNING: [Synth 8-7129] Port img_if\.wdata[16] in module img_rgf is either unconnected or has no load
+WARNING: [Synth 8-7129] Port img_if\.wdata[15] in module img_rgf is either unconnected or has no load
+WARNING: [Synth 8-7129] Port img_if\.wdata[14] in module img_rgf is either unconnected or has no load
+WARNING: [Synth 8-7129] Port img_if\.wdata[13] in module img_rgf is either unconnected or has no load
+WARNING: [Synth 8-7129] Port img_if\.wdata[12] in module img_rgf is either unconnected or has no load
+WARNING: [Synth 8-7129] Port img_if\.wdata[11] in module img_rgf is either unconnected or has no load
+WARNING: [Synth 8-7129] Port img_if\.wdata[10] in module img_rgf is either unconnected or has no load
+WARNING: [Synth 8-7129] Port img_if\.wdata[9] in module img_rgf is either unconnected or has no load
+WARNING: [Synth 8-7129] Port img_if\.wdata[8] in module img_rgf is either unconnected or has no load
+WARNING: [Synth 8-7129] Port img_if\.wdata[7] in module img_rgf is either unconnected or has no load
+WARNING: [Synth 8-7129] Port img_if\.wdata[6] in module img_rgf is either unconnected or has no load
+WARNING: [Synth 8-7129] Port img_if\.wdata[5] in module img_rgf is either unconnected or has no load
+WARNING: [Synth 8-7129] Port img_if\.wdata[4] in module img_rgf is either unconnected or has no load
+WARNING: [Synth 8-7129] Port img_if\.wdata[3] in module img_rgf is either unconnected or has no load
+WARNING: [Synth 8-7129] Port img_if\.wdata[2] in module img_rgf is either unconnected or has no load
+WARNING: [Synth 8-7129] Port img_if\.wdata[1] in module img_rgf is either unconnected or has no load
+WARNING: [Synth 8-7129] Port img_if\.clk in module img_rgf is either unconnected or has no load
+WARNING: [Synth 8-7129] Port img_if\.clk in module sequencer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fifo_if\.clk in module sequencer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port parsed_msg[msg_data][data][5][7] in module sequencer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port parsed_msg[msg_data][data][5][6] in module sequencer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port parsed_msg[msg_data][data][5][5] in module sequencer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port parsed_msg[msg_data][data][5][4] in module sequencer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port parsed_msg[msg_data][data][5][3] in module sequencer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port parsed_msg[msg_data][data][5][2] in module sequencer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port parsed_msg[msg_data][data][5][1] in module sequencer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port parsed_msg[msg_data][data][5][0] in module sequencer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port parsed_msg[msg_data][data][4][7] in module sequencer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port parsed_msg[msg_data][data][4][6] in module sequencer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port parsed_msg[msg_data][data][4][5] in module sequencer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port parsed_msg[msg_data][data][4][4] in module sequencer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port parsed_msg[msg_data][data][4][3] in module sequencer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port parsed_msg[msg_data][data][4][2] in module sequencer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port parsed_msg[msg_data][data][4][1] in module sequencer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port parsed_msg[msg_data][data][4][0] in module sequencer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port full in module sequencer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pkt_data[comma1][7] in module parser is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pkt_data[comma1][6] in module parser is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pkt_data[comma1][5] in module parser is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pkt_data[comma1][4] in module parser is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pkt_data[comma1][3] in module parser is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pkt_data[comma1][2] in module parser is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pkt_data[comma1][1] in module parser is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pkt_data[comma1][0] in module parser is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pkt_data[msg_close][7] in module parser is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pkt_data[msg_close][6] in module parser is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pkt_data[msg_close][5] in module parser is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pkt_data[msg_close][4] in module parser is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pkt_data[msg_close][3] in module parser is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pkt_data[msg_close][2] in module parser is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pkt_data[msg_close][1] in module parser is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pkt_data[msg_close][0] in module parser is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:13 ; elapsed = 00:00:22 . Memory (MB): peak = 3045.727 ; gain = 631.270 ; free physical = 2059 ; free virtual = 6472
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:13 ; elapsed = 00:00:22 . Memory (MB): peak = 3060.828 ; gain = 646.371 ; free physical = 2052 ; free virtual = 6465
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:13 ; elapsed = 00:00:22 . Memory (MB): peak = 3060.828 ; gain = 646.371 ; free physical = 2052 ; free virtual = 6465
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00.04 ; elapsed = 00:00:00.04 . Memory (MB): peak = 3061.633 ; gain = 0.074 ; free physical = 2048 ; free virtual = 6461
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/constrs_1/new/NexysA7-100T_Master.xdc]
+Finished Parsing XDC File [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/constrs_1/new/NexysA7-100T_Master.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [/Users/yuval/Projects/labs/lab_9_async_fifo/lab_9_async_fifo.srcs/constrs_1/new/NexysA7-100T_Master.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/chip_top_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/chip_top_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3170.414 ; gain = 0.000 ; free physical = 1971 ; free virtual = 6391
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00.03 ; elapsed = 00:00:00.03 . Memory (MB): peak = 3172.719 ; gain = 0.000 ; free physical = 1958 ; free virtual = 6378
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:25 ; elapsed = 00:00:35 . Memory (MB): peak = 3173.055 ; gain = 758.598 ; free physical = 1956 ; free virtual = 6379
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a100tcsg324-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:25 ; elapsed = 00:00:35 . Memory (MB): peak = 3181.172 ; gain = 766.715 ; free physical = 1956 ; free virtual = 6378
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:25 ; elapsed = 00:00:35 . Memory (MB): peak = 3181.227 ; gain = 766.770 ; free physical = 1956 ; free virtual = 6378
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'rx_phy'
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'rx_mac'
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'tx_mac'
+INFO: [Synth 8-802] inferred FSM for state register 'src_state_reg' in module 'handshake'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+             RX_PHY_IDLE |                               01 |                               00
+            RX_PHY_START |                               11 |                               01
+             RX_PHY_DATA |                               10 |                               10
+             RX_PHY_STOP |                               00 |                               11
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'rx_phy'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+             RX_MAC_IDLE |                             0010 |                               00
+           RX_MAC_OPCODE |                             0100 |                               01
+            RX_MAC_VALUE |                             1000 |                               10
+        RX_MAC_DONE_NEXT |                             0001 |                               11
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'one-hot' in module 'rx_mac'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+             TX_MAC_IDLE |                               00 |                               00
+         TX_MAC_TRANSMIT |                               10 |                               01
+             TX_MAC_WAIT |                               01 |                               10
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'tx_mac'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                SRC_IDLE |                               00 |                               00
+                 SRC_REQ |                               01 |                               01
+                SRC_WAIT |                               10 |                               10
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'src_state_reg' using encoding 'sequential' in module 'handshake'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:28 ; elapsed = 00:00:38 . Memory (MB): peak = 3182.438 ; gain = 767.980 ; free physical = 2012 ; free virtual = 6434
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   10 Bit       Adders := 2     
+	   2 Input    7 Bit       Adders := 1     
+	   2 Input    4 Bit       Adders := 7     
+	   3 Input    4 Bit       Adders := 2     
+	   2 Input    3 Bit       Adders := 2     
+	   2 Input    2 Bit       Adders := 3     
++---XORs : 
+	   2 Input      1 Bit         XORs := 12    
++---Registers : 
+	               32 Bit    Registers := 7     
+	               10 Bit    Registers := 3     
+	                8 Bit    Registers := 45    
+	                7 Bit    Registers := 1     
+	                4 Bit    Registers := 13    
+	                3 Bit    Registers := 2     
+	                2 Bit    Registers := 4     
+	                1 Bit    Registers := 51    
++---RAMs : 
+	              192 Bit	(8 X 24 bit)          RAMs := 1     
++---ROMs : 
+	                    ROMs := 3     
++---Muxes : 
+	   2 Input   32 Bit        Muxes := 2     
+	   3 Input   32 Bit        Muxes := 1     
+	   2 Input   24 Bit        Muxes := 1     
+	   2 Input   23 Bit        Muxes := 1     
+	   2 Input   16 Bit        Muxes := 2     
+	   2 Input   10 Bit        Muxes := 3     
+	   2 Input    8 Bit        Muxes := 25    
+	   5 Input    8 Bit        Muxes := 3     
+	   4 Input    8 Bit        Muxes := 4     
+	   2 Input    7 Bit        Muxes := 3     
+	   2 Input    4 Bit        Muxes := 13    
+	   4 Input    4 Bit        Muxes := 1     
+	   2 Input    3 Bit        Muxes := 2     
+	   3 Input    2 Bit        Muxes := 5     
+	   2 Input    2 Bit        Muxes := 20    
+	   4 Input    2 Bit        Muxes := 4     
+	   5 Input    2 Bit        Muxes := 1     
+	   2 Input    1 Bit        Muxes := 52    
+	   4 Input    1 Bit        Muxes := 7     
+	   3 Input    1 Bit        Muxes := 2     
+	   5 Input    1 Bit        Muxes := 5     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 240 (col length:80)
+BRAMs: 270 (col length: RAMB18 80 RAMB36 40)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7129] Port fifo_if\.wdata[31] in module fifo_rgf is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fifo_if\.wdata[30] in module fifo_rgf is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fifo_if\.wdata[29] in module fifo_rgf is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fifo_if\.wdata[28] in module fifo_rgf is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fifo_if\.wdata[27] in module fifo_rgf is either unconnected or has no load
+INFO: [Common 17-14] Message 'Synth 8-7129' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:36 ; elapsed = 00:00:47 . Memory (MB): peak = 3182.438 ; gain = 767.980 ; free physical = 2002 ; free virtual = 6426
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+ROM: Preliminary Mapping Report
++------------+--------------------------------+---------------+----------------+
+|Module Name | RTL Object                     | Depth x Width | Implemented As | 
++------------+--------------------------------+---------------+----------------+
+|rgb_rom     | g_rom[0].u_rom/data_o_reg      | 16384x32      | Block RAM      | 
+|rgb_rom     | g_rom[1].u_rom/data_o_reg      | 16384x32      | Block RAM      | 
+|rgb_rom     | g_rom[2].u_rom/data_o_reg      | 16384x32      | Block RAM      | 
+|write_path  | rom_counter_i/rom_addr_reg_rep | 16384x32      | Block RAM      | 
+|write_path  | rom_counter_i/rom_addr_reg_rep | 16384x32      | Block RAM      | 
+|write_path  | rom_counter_i/rom_addr_reg_rep | 16384x32      | Block RAM      | 
++------------+--------------------------------+---------------+----------------+
+
+
+Distributed RAM: Preliminary Mapping Report (see note below)
++------------+-------------------------------------------------+-----------+----------------------+-------------+
+|Module Name | RTL Object                                      | Inference | Size (Depth x Width) | Primitives  | 
++------------+-------------------------------------------------+-----------+----------------------+-------------+
+|chip_top    | chip_top_2clk_i/async_fifo_i/fifo_mem_i/mem_reg | Implied   | 8 x 24               | RAM32M x 4  | 
++------------+-------------------------------------------------+-----------+----------------------+-------------+
+
+Note: The table above is a preliminary report that shows the Distributed RAMs at the current stage of the synthesis flow. Some Distributed RAMs may be reimplemented as non Distributed RAM primitives later in the synthesis flow. Multiple instantiated RAMs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:47 ; elapsed = 00:01:01 . Memory (MB): peak = 3290.027 ; gain = 875.570 ; free physical = 1802 ; free virtual = 6231
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:49 ; elapsed = 00:01:04 . Memory (MB): peak = 3292.090 ; gain = 877.633 ; free physical = 1788 ; free virtual = 6216
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Distributed RAM: Final Mapping Report
++------------+-------------------------------------------------+-----------+----------------------+-------------+
+|Module Name | RTL Object                                      | Inference | Size (Depth x Width) | Primitives  | 
++------------+-------------------------------------------------+-----------+----------------------+-------------+
+|chip_top    | chip_top_2clk_i/async_fifo_i/fifo_mem_i/mem_reg | Implied   | 8 x 24               | RAM32M x 4  | 
++------------+-------------------------------------------------+-----------+----------------------+-------------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:51 ; elapsed = 00:01:05 . Memory (MB): peak = 3308.348 ; gain = 893.891 ; free physical = 1775 ; free virtual = 6203
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:56 ; elapsed = 00:01:12 . Memory (MB): peak = 3489.336 ; gain = 1074.879 ; free physical = 1616 ; free virtual = 6045
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:56 ; elapsed = 00:01:12 . Memory (MB): peak = 3489.348 ; gain = 1074.891 ; free physical = 1616 ; free virtual = 6045
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:56 ; elapsed = 00:01:12 . Memory (MB): peak = 3489.406 ; gain = 1074.949 ; free physical = 1615 ; free virtual = 6044
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:56 ; elapsed = 00:01:12 . Memory (MB): peak = 3489.418 ; gain = 1074.961 ; free physical = 1615 ; free virtual = 6044
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:56 ; elapsed = 00:01:12 . Memory (MB): peak = 3493.414 ; gain = 1078.957 ; free physical = 1604 ; free virtual = 6032
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:56 ; elapsed = 00:01:12 . Memory (MB): peak = 3493.414 ; gain = 1078.957 ; free physical = 1604 ; free virtual = 6032
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+---------+------+
+|      |Cell     |Count |
++------+---------+------+
+|1     |BUFG     |     1|
+|2     |CARRY4   |    39|
+|3     |LUT1     |    10|
+|4     |LUT2     |   202|
+|5     |LUT3     |   111|
+|6     |LUT4     |   157|
+|7     |LUT5     |    83|
+|8     |LUT6     |   136|
+|9     |MUXF7    |     2|
+|10    |RAM32M   |     4|
+|11    |RAMB36E1 |    48|
+|59    |FDCE     |   408|
+|60    |FDPE     |    21|
+|61    |FDRE     |   116|
+|62    |IBUF     |     4|
+|63    |OBUF     |     2|
++------+---------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:56 ; elapsed = 00:01:12 . Memory (MB): peak = 3493.445 ; gain = 1078.988 ; free physical = 1604 ; free virtual = 6032
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 92 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:52 ; elapsed = 00:01:08 . Memory (MB): peak = 3493.488 ; gain = 967.141 ; free physical = 1602 ; free virtual = 6031
+Synthesis Optimization Complete : Time (s): cpu = 00:00:56 ; elapsed = 00:01:13 . Memory (MB): peak = 3493.500 ; gain = 1079.035 ; free physical = 1602 ; free virtual = 6031
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00.04 ; elapsed = 00:00:00.04 . Memory (MB): peak = 3493.656 ; gain = 0.000 ; free physical = 1590 ; free virtual = 6025
+INFO: [Netlist 29-17] Analyzing 93 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3553.195 ; gain = 0.000 ; free physical = 1821 ; free virtual = 6256
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 4 instances were transformed.
+  RAM32M => RAM32M (RAMD32(x6), RAMS32(x2)): 4 instances
+
+Synth Design complete | Checksum: 84ba5aaf
+INFO: [Common 17-83] Releasing license: Synthesis
+135 Infos, 104 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:01:18 ; elapsed = 00:01:36 . Memory (MB): peak = 3555.250 ; gain = 1361.117 ; free physical = 1825 ; free virtual = 6260
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 2657.438; main = 2303.431; forked = 540.254
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 5812.102; main = 3553.285; forked = 2641.418
+Write ShapeDB Complete: Time (s): cpu = 00:00:00.09 ; elapsed = 00:00:00.1 . Memory (MB): peak = 3578.809 ; gain = 0.383 ; free physical = 1824 ; free virtual = 6260
+INFO: [Common 17-1381] The checkpoint '/Users/yuval/Projects/labs/lab_9_async_fifo/build/vivado/lab_9_async_fifo.runs/synth_chip_top/chip_top.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file chip_top_utilization_synth.rpt -pb chip_top_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Mon Dec  7 12:19:29 2026...

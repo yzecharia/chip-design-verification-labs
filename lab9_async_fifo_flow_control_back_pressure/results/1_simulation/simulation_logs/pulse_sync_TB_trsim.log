@@ -1,0 +1,27 @@
+                                 █▀▀ █▀█    ▟▛
+                                 ▀▀█ █▀▀▜▙ ▟▛
+                                 ▀▀▀ ▀   ▜█▛
+                          SPV | Sapphire Verification
+                     TraceSim 1.6.0 r2 - Released 12/03/26
+           SPV and TraceSim are trademarks of Sapphire Verification.
+                                   spveda.com
+TraceSim: license acquired successfully.
+TraceSim: No newer eligible release is available.
+trsim: Native compilation succeeded; compiler=bundled TCC; wall=0.315018s; peak RSS=33044 KiB
+[0] TASK: reset both domains
+[108] Scenario 1 - no pulse after reset
+[348] PASS: Scenario 1 - fast to slow - 0 pulses
+[348] PASS: Scenario 1 - slow to fast - 0 pulses
+[348] Scenario 2 - one pulse, fast to slow
+[492] PASS: Scenario 2 - one pulse, fast to slow - 1 pulses
+[492] Scenario 3 - two pulses, fast to slow
+[732] PASS: Scenario 3 - two pulses, fast to slow - 2 pulses
+[732] Scenario 4 - one pulse, slow to fast
+[875] PASS: Scenario 4 - one pulse, slow to fast - 1 pulses
+[875] Scenario 5 - two pulses, slow to fast
+[1095] PASS: Scenario 5 - two pulses, slow to fast - 2 pulses
+TEST PASSED
+TraceSim Native simulated time: 1212 ticks (1e-9s)
+TraceSim Native simulation wall: 0.034988s; CPU: 0.032810s
+TraceSim Native simulation speed: 3.46408e-05 simulated seconds/second
+trsim: Native simulation succeeded; compiler=bundled TCC; wall=0.642327s; peak RSS=33000 KiB

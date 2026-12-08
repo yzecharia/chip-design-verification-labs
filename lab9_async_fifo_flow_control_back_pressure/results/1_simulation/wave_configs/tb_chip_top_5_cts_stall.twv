@@ -1,0 +1,111 @@
+{
+ "path": "/Users/yuval/Projects/labs/lab_9_async_fifo/build/spv/behavioral/tb_chip_top/tb_chip_top.fst",
+ "t0": 968306,
+ "t1": 1023306,
+ "cursor": 974306,
+ "timescale": "1 ns",
+ "grid": true,
+ "snap": true,
+ "full_names": false,
+ "row_height": 22,
+ "markers": [
+  {
+   "name": "1",
+   "time": 974306
+  },
+  {
+   "name": "2",
+   "time": 1014306
+  }
+ ],
+ "signals": [
+  {
+   "name": "cts",
+   "path": "tb_chip_top.uif.cts",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 4287289599
+  },
+  {
+   "name": "cts_sync",
+   "path": "tb_chip_top.dut.chip_top_2clk_i.uart_top_i.cts_sync",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 4287289599
+  },
+  {
+   "name": "state",
+   "path": "tb_chip_top.dut.chip_top_2clk_i.uart_top_i.tx_mac_i.state",
+   "kind": "signal",
+   "radix": 3,
+   "expanded": false,
+   "color": 1810074367
+  },
+  {
+   "name": "byte_cnt",
+   "path": "tb_chip_top.dut.chip_top_2clk_i.uart_top_i.tx_mac_i.byte_cnt",
+   "kind": "signal",
+   "radix": 3,
+   "expanded": false,
+   "color": 1810074367
+  },
+  {
+   "name": "phy_done",
+   "path": "tb_chip_top.dut.chip_top_2clk_i.uart_top_i.phy_done",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 3013476351
+  },
+  {
+   "name": "tx",
+   "path": "tb_chip_top.uif.tx",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 4287289599
+  },
+  {
+   "name": "busy_tx",
+   "path": "tb_chip_top.dut.chip_top_2clk_i.busy_tx",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 4289285631
+  },
+  {
+   "name": "pop",
+   "path": "tb_chip_top.dut.chip_top_2clk_i.pop",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 3013476351
+  },
+  {
+   "name": "rptr",
+   "path": "tb_chip_top.dut.chip_top_2clk_i.async_fifo_i.rclk_block_i.r_ptr_bin",
+   "kind": "signal",
+   "radix": 3,
+   "expanded": false,
+   "color": 1810074367
+  },
+  {
+   "name": "rom_addr",
+   "path": "tb_chip_top.dut.chip_top_2clk_i.write_path_i.rom_addr",
+   "kind": "signal",
+   "radix": 3,
+   "expanded": false,
+   "color": 1810074367
+  },
+  {
+   "name": "col_cnt",
+   "path": "tb_chip_top.dut.chip_top_2clk_i.col_cnt",
+   "kind": "signal",
+   "radix": 3,
+   "expanded": false,
+   "color": 1810074367
+  }
+ ]
+}

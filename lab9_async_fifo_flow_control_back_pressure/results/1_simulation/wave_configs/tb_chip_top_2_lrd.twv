@@ -1,0 +1,167 @@
+{
+ "path": "/Users/yuval/Projects/labs/lab_9_async_fifo/build/spv/behavioral/tb_chip_top/tb_chip_top.fst",
+ "t0": 256735,
+ "t1": 256905,
+ "cursor": 256765,
+ "timescale": "1 ns",
+ "grid": true,
+ "snap": true,
+ "full_names": false,
+ "row_height": 22,
+ "markers": [
+  {
+   "name": "1",
+   "time": 256765
+  },
+  {
+   "name": "2",
+   "time": 256795
+  },
+  {
+   "name": "3",
+   "time": 256825
+  },
+  {
+   "name": "4",
+   "time": 256845
+  }
+ ],
+ "signals": [
+  {
+   "name": "clk",
+   "path": "tb_chip_top.clk",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 2594550271
+  },
+  {
+   "name": "rom_rdy",
+   "path": "tb_chip_top.dut.chip_top_2clk_i.write_path_i.rom_rdy",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 4289285631
+  },
+  {
+   "name": "load_st",
+   "path": "tb_chip_top.dut.chip_top_2clk_i.write_path_i.buffer_ctrl_i.load_state",
+   "kind": "signal",
+   "radix": 3,
+   "expanded": false,
+   "color": 1810074367
+  },
+  {
+   "name": "load",
+   "path": "tb_chip_top.dut.chip_top_2clk_i.write_path_i.load",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 3013476351
+  },
+  {
+   "name": "push",
+   "path": "tb_chip_top.dut.chip_top_2clk_i.push",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 3013476351
+  },
+  {
+   "name": "pixel",
+   "path": "tb_chip_top.dut.chip_top_2clk_i.pixel",
+   "kind": "signal",
+   "radix": 1,
+   "expanded": false,
+   "color": 1556676607
+  },
+  {
+   "name": "wptr",
+   "path": "tb_chip_top.dut.chip_top_2clk_i.async_fifo_i.wclk_block_i.w_ptr_bin",
+   "kind": "signal",
+   "radix": 3,
+   "expanded": false,
+   "color": 1810074367
+  },
+  {
+   "name": "size",
+   "path": "tb_chip_top.dut.chip_top_2clk_i.async_fifo_i.wclk_block_i.curr_size",
+   "kind": "signal",
+   "radix": 3,
+   "expanded": false,
+   "color": 1810074367
+  },
+  {
+   "name": "a_full",
+   "path": "tb_chip_top.dut.chip_top_2clk_i.almost_full",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 4289285631
+  },
+  {
+   "name": "full",
+   "path": "tb_chip_top.dut.chip_top_2clk_i.full",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 4289285631
+  },
+  {
+   "name": "wptr@R",
+   "path": "tb_chip_top.dut.chip_top_2clk_i.async_fifo_i.rclk_block_i.w_ptr_bin",
+   "kind": "signal",
+   "radix": 3,
+   "expanded": false,
+   "color": 1810074367
+  },
+  {
+   "name": "rptr",
+   "path": "tb_chip_top.dut.chip_top_2clk_i.async_fifo_i.rclk_block_i.r_ptr_bin",
+   "kind": "signal",
+   "radix": 3,
+   "expanded": false,
+   "color": 1810074367
+  },
+  {
+   "name": "empty",
+   "path": "tb_chip_top.dut.chip_top_2clk_i.empty",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 4289285631
+  },
+  {
+   "name": "a_empty",
+   "path": "tb_chip_top.dut.chip_top_2clk_i.almost_empty",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 4289285631
+  },
+  {
+   "name": "ae_sync",
+   "path": "tb_chip_top.dut.chip_top_2clk_i.almost_empty_sync",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 4289285631
+  },
+  {
+   "name": "pop",
+   "path": "tb_chip_top.dut.chip_top_2clk_i.pop",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 3013476351
+  },
+  {
+   "name": "busy_tx",
+   "path": "tb_chip_top.dut.chip_top_2clk_i.busy_tx",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 4289285631
+  }
+ ]
+}

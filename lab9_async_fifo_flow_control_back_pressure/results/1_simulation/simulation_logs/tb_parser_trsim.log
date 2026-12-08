@@ -1,0 +1,62 @@
+                                 █▀▀ █▀█    ▟▛
+                                 ▀▀█ █▀▀▜▙ ▟▛
+                                 ▀▀▀ ▀   ▜█▛
+                          SPV | Sapphire Verification
+                     TraceSim 1.6.0 r2 - Released 12/03/26
+           SPV and TraceSim are trademarks of Sapphire Verification.
+                                   spveda.com
+TraceSim: license acquired successfully.
+TraceSim: No newer eligible release is available.
+trsim: Native compilation succeeded; compiler=bundled TCC; wall=0.454380s; peak RSS=33200 KiB
+Time: 0 | TASK: Reset DUT
+Time: 10 | Scenario 1 - color message
+Time: 10 | TASK: Send 7b523132332c473034352c423230307d
+Time: 20 | PASS: color message
+Time: 30 | PASS: color message - msg_valid one clock, fields held
+Time: 30 | Scenario 2 - write message
+Time: 30 | TASK: Send 7b570100042c560012342c560056787d
+Time: 40 | PASS: write message
+Time: 50 | PASS: write message - msg_valid one clock, fields held
+Time: 50 | Scenario 3 - read command
+Time: 50 | TASK: Send 000000000000000000007b520200087d
+Time: 60 | PASS: read command
+Time: 70 | PASS: read command - msg_valid one clock, fields held
+Time: 70 | Scenario 4 - led message
+Time: 70 | TASK: Send 000000000000000000007b4c3031377d
+Time: 80 | PASS: led 17
+Time: 90 | PASS: led 17 - msg_valid one clock, fields held
+Time: 90 | TASK: Send 000000000000000000007b4c3031367d
+Time: 100 | PASS: led 16
+Time: 110 | PASS: led 16 - msg_valid one clock, fields held
+Time: 110 | Scenario 5 - invalid packets
+Time: 110 | TASK: Send 7b523235362c473030302c423030307d
+Time: 120 | PASS: color value above 255
+Time: 130 | TASK: Send 7b570100042c560112342c560056787d
+Time: 140 | PASS: write with a first V byte that is not 0
+Time: 150 | TASK: Send 000000000000000000007b4c3031387d
+Time: 160 | PASS: led value that is not 016 or 017
+Time: 170 | Scenario 6 - lower-case opcodes
+Time: 170 | TASK: Send 7b723132332c673034352c623230307d
+Time: 180 | PASS: lower-case color message
+Time: 190 | PASS: lower-case color message - msg_valid one clock, fields held
+Time: 190 | TASK: Send 7b770100042c760012342c760056787d
+Time: 200 | PASS: lower-case write message
+Time: 210 | PASS: lower-case write message - msg_valid one clock, fields held
+Time: 210 | TASK: Send 000000000000000000007b720200087d
+Time: 220 | PASS: lower-case read command
+Time: 230 | PASS: lower-case read command - msg_valid one clock, fields held
+Time: 230 | TASK: Send 000000000000000000007b6c3031377d
+Time: 240 | PASS: lower-case led 17
+Time: 250 | PASS: lower-case led 17 - msg_valid one clock, fields held
+Time: 250 | Scenario 7 - classifier keeps the last valid message
+Time: 250 | TASK: Send 7b523031302c473032302c423033307d
+Time: 260 | PASS: valid color before an invalid packet
+Time: 270 | PASS: valid color before an invalid packet - msg_valid one clock, fields held
+Time: 270 | TASK: Send 7b523939392c473032302c423033307d
+Time: 280 | PASS: invalid color after a valid one
+Time: 290 | PASS: held message unchanged after an invalid packet
+TEST PASSED
+TraceSim Native simulated time: 290 ticks (1e-9s)
+TraceSim Native simulation wall: 0.071100s; CPU: 0.066881s
+TraceSim Native simulation speed: 4.07876e-06 simulated seconds/second
+trsim: Native simulation succeeded; compiler=bundled TCC; wall=0.914927s; peak RSS=33160 KiB

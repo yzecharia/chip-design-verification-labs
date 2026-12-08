@@ -1,0 +1,70 @@
+                                 █▀▀ █▀█    ▟▛
+                                 ▀▀█ █▀▀▜▙ ▟▛
+                                 ▀▀▀ ▀   ▜█▛
+                          SPV | Sapphire Verification
+                     TraceSim 1.6.0 r2 - Released 12/03/26
+           SPV and TraceSim are trademarks of Sapphire Verification.
+                                   spveda.com
+TraceSim: license acquired successfully.
+TraceSim: No newer eligible release is available.
+trsim: Native compilation succeeded; compiler=bundled TCC; wall=0.278810s; peak RSS=32916 KiB
+Time: 0 | TASK: Reset DUT
+Time: 330 | TASK: Sending frame: 1101001010
+Time: 330 | TASK: Sending bit[0] | rx = 0
+Time: 650 | TASK: Sending bit[1] | rx = 1
+Time: 970 | TASK: Sending bit[2] | rx = 0
+Time: 1290 | TASK: Sending bit[3] | rx = 1
+Time: 1610 | TASK: Sending bit[4] | rx = 0
+Time: 1930 | TASK: Sending bit[5] | rx = 0
+Time: 2250 | TASK: Sending bit[6] | rx = 1
+Time: 2570 | TASK: Sending bit[7] | rx = 0
+Time: 2890 | TASK: Sending bit[8] | rx = 1
+Time: 3210 | TASK: Sending bit[9] | rx = 1
+Time: 3540 | TASK: Sending frame: 1010110100
+Time: 3540 | TASK: Sending bit[0] | rx = 0
+Time: 3860 | TASK: Sending bit[1] | rx = 0
+Time: 4180 | TASK: Sending bit[2] | rx = 1
+Time: 4500 | TASK: Sending bit[3] | rx = 0
+Time: 4820 | TASK: Sending bit[4] | rx = 1
+Time: 5140 | TASK: Sending bit[5] | rx = 1
+Time: 5460 | TASK: Sending bit[6] | rx = 0
+Time: 5780 | TASK: Sending bit[7] | rx = 1
+Time: 6100 | TASK: Sending bit[8] | rx = 0
+Time: 6420 | TASK: Sending bit[9] | rx = 1
+Time: 6750 | TASK: Sending frame with stop = 0: 0001111000
+Time: 6750 | TASK: Sending bit[0] | rx = 0
+Time: 7070 | TASK: Sending bit[1] | rx = 0
+Time: 7390 | TASK: Sending bit[2] | rx = 0
+Time: 7710 | TASK: Sending bit[3] | rx = 1
+Time: 8030 | TASK: Sending bit[4] | rx = 1
+Time: 8350 | TASK: Sending bit[5] | rx = 1
+Time: 8670 | TASK: Sending bit[6] | rx = 1
+Time: 8990 | TASK: Sending bit[7] | rx = 0
+Time: 9310 | TASK: Sending bit[8] | rx = 0
+Time: 9630 | TASK: Sending bit[9] | rx = 0
+Time: 13550 | TASK: Sending frame: 1111111110
+Time: 13550 | TASK: Sending bit[0] | rx = 0
+Time: 13870 | TASK: Sending bit[1] | rx = 1
+Time: 14190 | TASK: Sending bit[2] | rx = 1
+Time: 14510 | TASK: Sending bit[3] | rx = 1
+Time: 14830 | TASK: Sending bit[4] | rx = 1
+Time: 15150 | TASK: Sending bit[5] | rx = 1
+Time: 15470 | TASK: Sending bit[6] | rx = 1
+Time: 15790 | TASK: Sending bit[7] | rx = 1
+Time: 16110 | TASK: Sending bit[8] | rx = 1
+Time: 16430 | TASK: Sending bit[9] | rx = 1
+Time: 16760 | TASK: Sending frame: 1000000000
+Time: 16760 | TASK: Sending bit[0] | rx = 0
+Time: 17080 | TASK: Sending bit[1] | rx = 0
+Time: 17400 | TASK: Sending bit[2] | rx = 0
+Time: 17720 | TASK: Sending bit[3] | rx = 0
+Time: 18040 | TASK: Sending bit[4] | rx = 0
+Time: 18360 | TASK: Sending bit[5] | rx = 0
+Time: 18680 | TASK: Sending bit[6] | rx = 0
+Time: 19000 | TASK: Sending bit[7] | rx = 0
+Time: 19320 | TASK: Sending bit[8] | rx = 0
+Time: 19640 | TASK: Sending bit[9] | rx = 1
+TraceSim Native simulated time: 19970 ticks (1e-9s)
+TraceSim Native simulation wall: 0.043297s; CPU: 0.038775s
+TraceSim Native simulation speed: 0.000461234 simulated seconds/second
+trsim: Native simulation succeeded; compiler=bundled TCC; wall=0.656489s; peak RSS=32872 KiB

@@ -1,0 +1,147 @@
+{
+ "path": "/Users/yuval/Projects/labs/lab_9_async_fifo/build/spv/behavioral/write_path_TB/write_path_TB.fst",
+ "t0": 1295,
+ "t1": 1525,
+ "cursor": 1315,
+ "timescale": "1 ns",
+ "grid": true,
+ "snap": true,
+ "full_names": false,
+ "row_height": 22,
+ "markers": [
+  {
+   "name": "1",
+   "time": 1315
+  },
+  {
+   "name": "2",
+   "time": 1415
+  },
+  {
+   "name": "3",
+   "time": 1445
+  }
+ ],
+ "signals": [
+  {
+   "name": "clk",
+   "path": "write_path_TB.clk",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 2594550271
+  },
+  {
+   "name": "clear_pulse",
+   "path": "write_path_TB.clear_pulse",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 3013476351
+  },
+  {
+   "name": "busy",
+   "path": "write_path_TB.DUT.buffer_ctrl_i.busy",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 4289285631
+  },
+  {
+   "name": "rom_rdy",
+   "path": "write_path_TB.DUT.rom_rdy",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 4289285631
+  },
+  {
+   "name": "load_st",
+   "path": "write_path_TB.DUT.buffer_ctrl_i.load_state",
+   "kind": "signal",
+   "radix": 3,
+   "expanded": false,
+   "color": 1810074367
+  },
+  {
+   "name": "load",
+   "path": "write_path_TB.DUT.load",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 3013476351
+  },
+  {
+   "name": "push",
+   "path": "write_path_TB.push",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 3013476351
+  },
+  {
+   "name": "col_sel",
+   "path": "write_path_TB.DUT.col_sel",
+   "kind": "signal",
+   "radix": 3,
+   "expanded": false,
+   "color": 1810074367
+  },
+  {
+   "name": "rom_addr",
+   "path": "write_path_TB.DUT.rom_addr",
+   "kind": "signal",
+   "radix": 3,
+   "expanded": false,
+   "color": 1810074367
+  },
+  {
+   "name": "pixel",
+   "path": "write_path_TB.pixel",
+   "kind": "signal",
+   "radix": 1,
+   "expanded": false,
+   "color": 1556676607
+  },
+  {
+   "name": "pop",
+   "path": "write_path_TB.pop",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 3013476351
+  },
+  {
+   "name": "level",
+   "path": "write_path_TB.level",
+   "kind": "signal",
+   "radix": 3,
+   "expanded": false,
+   "color": 1810074367
+  },
+  {
+   "name": "a_empty",
+   "path": "write_path_TB.almost_empty",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 4289285631
+  },
+  {
+   "name": "a_full",
+   "path": "write_path_TB.almost_full",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 4289285631
+  },
+  {
+   "name": "cnt_max",
+   "path": "write_path_TB.rom_cnt_max",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 4289285631
+  }
+ ]
+}

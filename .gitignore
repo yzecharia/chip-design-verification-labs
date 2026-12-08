@@ -8,6 +8,7 @@ build/
 *.xpr
 !lab7_register_files_dds_pwm/lab7.xpr
 !lab8_fifo_flow_control_back_pressure/lab_8.xpr
+!lab9_async_fifo_flow_control_back_pressure/lab_9_async_fifo.xpr
 *.cache/
 *.hw/
 *.ip_user_files/

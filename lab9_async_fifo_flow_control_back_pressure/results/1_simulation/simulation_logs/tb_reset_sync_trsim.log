@@ -1,0 +1,14 @@
+                                 █▀▀ █▀█    ▟▛
+                                 ▀▀█ █▀▀▜▙ ▟▛
+                                 ▀▀▀ ▀   ▜█▛
+                          SPV | Sapphire Verification
+                     TraceSim 1.6.0 r2 - Released 12/03/26
+           SPV and TraceSim are trademarks of Sapphire Verification.
+                                   spveda.com
+TraceSim: license acquired successfully.
+TraceSim: No newer eligible release is available.
+trsim: Native compilation succeeded; compiler=bundled TCC; wall=0.348052s; peak RSS=32728 KiB
+TraceSim Native simulated time: 65 ticks (1e-9s)
+TraceSim Native simulation wall: 0.032607s; CPU: 0.024092s
+TraceSim Native simulation speed: 1.99345e-06 simulated seconds/second
+trsim: Native simulation succeeded; compiler=bundled TCC; wall=0.774261s; peak RSS=32684 KiB

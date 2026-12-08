@@ -1,0 +1,115 @@
+{
+ "path": "/Users/yuval/Projects/labs/lab_9_async_fifo/build/spv/behavioral/tb_chip_top/tb_chip_top.fst",
+ "t0": 462265,
+ "t1": 462405,
+ "cursor": 462285,
+ "timescale": "1 ns",
+ "grid": true,
+ "snap": true,
+ "full_names": false,
+ "row_height": 22,
+ "markers": [
+  {
+   "name": "1",
+   "time": 462285
+  },
+  {
+   "name": "2",
+   "time": 462335
+  },
+  {
+   "name": "3",
+   "time": 462365
+  }
+ ],
+ "signals": [
+  {
+   "name": "clk",
+   "path": "tb_chip_top.clk",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 2594550271
+  },
+  {
+   "name": "load",
+   "path": "tb_chip_top.dut.chip_top_2clk_i.write_path_i.load",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 3013476351
+  },
+  {
+   "name": "push",
+   "path": "tb_chip_top.dut.chip_top_2clk_i.push",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 3013476351
+  },
+  {
+   "name": "col_sel",
+   "path": "tb_chip_top.dut.chip_top_2clk_i.write_path_i.col_sel",
+   "kind": "signal",
+   "radix": 3,
+   "expanded": false,
+   "color": 1810074367
+  },
+  {
+   "name": "rom_addr",
+   "path": "tb_chip_top.dut.chip_top_2clk_i.write_path_i.rom_addr",
+   "kind": "signal",
+   "radix": 3,
+   "expanded": false,
+   "color": 1810074367
+  },
+  {
+   "name": "cnt_max",
+   "path": "tb_chip_top.dut.chip_top_2clk_i.rom_cnt_max",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 4289285631
+  },
+  {
+   "name": "cnt_max_s",
+   "path": "tb_chip_top.dut.chip_top_2clk_i.rom_cnt_max_sync",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 4289285631
+  },
+  {
+   "name": "size",
+   "path": "tb_chip_top.dut.chip_top_2clk_i.async_fifo_i.wclk_block_i.curr_size",
+   "kind": "signal",
+   "radix": 3,
+   "expanded": false,
+   "color": 1810074367
+  },
+  {
+   "name": "a_empty",
+   "path": "tb_chip_top.dut.chip_top_2clk_i.almost_empty",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 4289285631
+  },
+  {
+   "name": "a_full",
+   "path": "tb_chip_top.dut.chip_top_2clk_i.almost_full",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 4289285631
+  },
+  {
+   "name": "busy",
+   "path": "tb_chip_top.dut.chip_top_2clk_i.busy",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 4289285631
+  }
+ ]
+}

@@ -1,0 +1,119 @@
+{
+ "path": "/Users/yuval/Projects/labs/lab_9_async_fifo/build/spv/behavioral/tb_handshake/tb_handshake.fst",
+ "t0": 35,
+ "t1": 210,
+ "cursor": 55,
+ "timescale": "1 ns",
+ "grid": true,
+ "snap": true,
+ "full_names": false,
+ "row_height": 22,
+ "markers": [
+  {
+   "name": "1",
+   "time": 55
+  },
+  {
+   "name": "2",
+   "time": 85
+  },
+  {
+   "name": "3",
+   "time": 115
+  },
+  {
+   "name": "4",
+   "time": 185
+  }
+ ],
+ "signals": [
+  {
+   "name": "src_clk",
+   "path": "tb_handshake.src_clk",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 2594550271
+  },
+  {
+   "name": "src_send",
+   "path": "tb_handshake.src_send",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 3013476351
+  },
+  {
+   "name": "src_st",
+   "path": "tb_handshake.dut.src_state",
+   "kind": "signal",
+   "radix": 3,
+   "expanded": false,
+   "color": 1810074367
+  },
+  {
+   "name": "src_req",
+   "path": "tb_handshake.dut.src_req",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 3013476351
+  },
+  {
+   "name": "dst_clk",
+   "path": "tb_handshake.dst_clk",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 2594550271
+  },
+  {
+   "name": "dst_req",
+   "path": "tb_handshake.dut.dst_req",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 3013476351
+  },
+  {
+   "name": "dst_st",
+   "path": "tb_handshake.dut.dst_state",
+   "kind": "signal",
+   "radix": 3,
+   "expanded": false,
+   "color": 1810074367
+  },
+  {
+   "name": "dst_pulse",
+   "path": "tb_handshake.dst_pulse",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 3013476351
+  },
+  {
+   "name": "dst_ack",
+   "path": "tb_handshake.dut.dst_ack",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 3013476351
+  },
+  {
+   "name": "src_ack",
+   "path": "tb_handshake.dut.src_ack",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 3013476351
+  },
+  {
+   "name": "src_busy",
+   "path": "tb_handshake.src_busy",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 4289285631
+  }
+ ]
+}

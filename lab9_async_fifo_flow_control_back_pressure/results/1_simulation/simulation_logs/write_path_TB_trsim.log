@@ -1,0 +1,27 @@
+                                 █▀▀ █▀█    ▟▛
+                                 ▀▀█ █▀▀▜▙ ▟▛
+                                 ▀▀▀ ▀   ▜█▛
+                          SPV | Sapphire Verification
+                     TraceSim 1.6.0 r2 - Released 12/03/26
+           SPV and TraceSim are trademarks of Sapphire Verification.
+                                   spveda.com
+TraceSim: license acquired successfully.
+TraceSim: No newer eligible release is available.
+trsim: Native compilation succeeded; compiler=bundled TCC; wall=0.283637s; peak RSS=35532 KiB
+Time: 0 | TASK: Reset DUT
+[35] Scenario 1 - idle after reset
+[235] PASS: Scenario 1
+[235] Scenario 2 - fast reader
+[505] PASS : Scenario 2 - fast reader
+[505] Scenario 3 - slow reader
+[1305] PASS : Scenario 3 - slow reader
+[1305] Scenario 4 - reader stops in the middle
+[2335] PASS: Scenario 4 - stopped with level=8
+[2515] PASS : Scenario 4 - image complete after the reader resumed
+[2515] Scenario 5 - clear in the middle of an image
+[2905] PASS : Scenario 5 - full image after a restart
+TEST PASSED
+TraceSim Native simulated time: 3005 ticks (1e-9s)
+TraceSim Native simulation wall: 0.043051s; CPU: 0.038999s
+TraceSim Native simulation speed: 6.98012e-05 simulated seconds/second
+trsim: Native simulation succeeded; compiler=bundled TCC; wall=0.582222s; peak RSS=35488 KiB

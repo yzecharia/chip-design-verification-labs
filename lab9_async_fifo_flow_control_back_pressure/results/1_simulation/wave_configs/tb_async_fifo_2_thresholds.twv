@@ -1,0 +1,147 @@
+{
+ "path": "/Users/yuval/Projects/labs/lab_9_async_fifo/build/spv/behavioral/tb_async_fifo/tb_async_fifo.fst",
+ "t0": 8280,
+ "t1": 9780,
+ "cursor": 8980,
+ "timescale": "1 ns",
+ "grid": true,
+ "snap": true,
+ "full_names": false,
+ "row_height": 22,
+ "markers": [
+  {
+   "name": "1",
+   "time": 8980
+  },
+  {
+   "name": "2",
+   "time": 9115
+  },
+  {
+   "name": "3",
+   "time": 9715
+  }
+ ],
+ "signals": [
+  {
+   "name": "push",
+   "path": "tb_async_fifo.dut.push",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 3013476351
+  },
+  {
+   "name": "wptr",
+   "path": "tb_async_fifo.dut.wclk_block_i.w_ptr_bin",
+   "kind": "signal",
+   "radix": 3,
+   "expanded": false,
+   "color": 1810074367
+  },
+  {
+   "name": "wgrey",
+   "path": "tb_async_fifo.dut.w_ptr_grey",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 1810074367
+  },
+  {
+   "name": "rptr@W",
+   "path": "tb_async_fifo.dut.wclk_block_i.r_ptr_bin",
+   "kind": "signal",
+   "radix": 3,
+   "expanded": false,
+   "color": 1810074367
+  },
+  {
+   "name": "size",
+   "path": "tb_async_fifo.dut.wclk_block_i.curr_size",
+   "kind": "signal",
+   "radix": 3,
+   "expanded": false,
+   "color": 1810074367
+  },
+  {
+   "name": "a_full",
+   "path": "tb_async_fifo.dut.almost_full",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 4289285631
+  },
+  {
+   "name": "full",
+   "path": "tb_async_fifo.dut.full",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 4289285631
+  },
+  {
+   "name": "w_err",
+   "path": "tb_async_fifo.dut.w_internal_err",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 4284243199
+  },
+  {
+   "name": "rclk",
+   "path": "tb_async_fifo.dut.rclk",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 2594550271
+  },
+  {
+   "name": "pop",
+   "path": "tb_async_fifo.dut.pop",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 3013476351
+  },
+  {
+   "name": "rptr",
+   "path": "tb_async_fifo.dut.rclk_block_i.r_ptr_bin",
+   "kind": "signal",
+   "radix": 3,
+   "expanded": false,
+   "color": 1810074367
+  },
+  {
+   "name": "wptr@R",
+   "path": "tb_async_fifo.dut.rclk_block_i.w_ptr_bin",
+   "kind": "signal",
+   "radix": 3,
+   "expanded": false,
+   "color": 1810074367
+  },
+  {
+   "name": "a_empty",
+   "path": "tb_async_fifo.dut.almost_empty",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 4289285631
+  },
+  {
+   "name": "empty",
+   "path": "tb_async_fifo.dut.empty",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 4289285631
+  },
+  {
+   "name": "r_err",
+   "path": "tb_async_fifo.dut.r_internal_err",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 4284243199
+  }
+ ]
+}

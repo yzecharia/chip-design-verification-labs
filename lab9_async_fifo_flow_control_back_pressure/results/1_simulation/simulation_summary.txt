@@ -1,0 +1,21 @@
+SPV TraceSim, SIM defines, 18 testbenches with a TraceSim log.
+New or changed in Lab 9:
+tb_async_fifo     async_fifo_top                   2 interfaces, 2 drivers, 2 monitors, scoreboard (queue), 2 covergroups,   0 errors  14,580 ns
+                                                   2 bound SVA modules (2 assertions, 4 covers)
+tb_handshake      handshake                        tasks, counters, 4 clock ratios, 2 SVA                                    0 errors  34,684 ns
+tb_reset_sync     reset_sync                       directed checks, 1 SVA                                                    0 errors  65 ns
+synchronizer_TB   synchronizer, comb_synchronizer  directed latency checks, 1 SVA                                            0 errors  485 ns
+pulse_sync_TB     pulse_sync                       pulse counters, 2 SVA                                                     0 errors  1,212 ns
+tb_bin2grey       bin2grey                         all 32 codes against a reference function                                 0 errors  325 ns
+tb_grey2bin       grey2bin                         all 32 codes against a reference function                                 0 errors  315 ns
+write_path_TB     write_path                       FIFO level model, expected pixels from the .mem files, 3 SVA              0 errors  3,005 ns
+tb_rx_phy         rx_phy                           frame tasks, 2 SVA                                                        0 errors  19,970 ns
+tb_chip_top       chip_top (whole design)          UART driver, monitor, 2 mailboxes, scoreboard: picture, cts, rts          0 errors  2,491,095 ns
+Carried over from Lab 8 with interface updates, run again on the Lab 9 code:
+tb_baud_gen, tb_rx_mac, tb_tx_phy, tb_parser, tx_mac_TB, sequencer_TB, fifo_rgf_TB, tb_fifo                    0 errors
+All 18 testbenches pass.
+tb_async_fifo functional coverage: write domain 100.0 %, read domain 80.0 % (cp_pop_busy not hit).
+tb_async_fifo: the three "push into a full fifo" warnings come from the overflow test, which pushes on purpose.
+A_wptr_grey and A_rptr_grey (one bit change per Gray step) are commented out: TraceSim does not accept $countones
+inside a property. The covers of the same step stay on.
+tx_mac_TB: the property NO_START_ON_CTS is commented out, TraceSim does not support |=>.

@@ -1,0 +1,51 @@
+{
+ "path": "/Users/yuval/Projects/labs/lab_9_async_fifo/build/spv/behavioral/synchronizer_TB/synchronizer_TB.fst",
+ "t0": 362,
+ "t1": 482,
+ "cursor": 392,
+ "timescale": "1 ns",
+ "grid": true,
+ "snap": true,
+ "full_names": false,
+ "row_height": 22,
+ "markers": [
+  {
+   "name": "1",
+   "time": 392
+  }
+ ],
+ "signals": [
+  {
+   "name": "sclk",
+   "path": "synchronizer_TB.sclk",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 2594550271
+  },
+  {
+   "name": "c_in",
+   "path": "synchronizer_TB.c_in",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 3013476351
+  },
+  {
+   "name": "s_reg",
+   "path": "synchronizer_TB.DUT2.s_signal_reg",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 3013476351
+  },
+  {
+   "name": "c_out",
+   "path": "synchronizer_TB.c_out",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 3013476351
+  }
+ ]
+}

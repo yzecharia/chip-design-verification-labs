@@ -1,0 +1,96 @@
+                                 █▀▀ █▀█    ▟▛
+                                 ▀▀█ █▀▀▜▙ ▟▛
+                                 ▀▀▀ ▀   ▜█▛
+                          SPV | Sapphire Verification
+                     TraceSim 1.6.0 r2 - Released 12/03/26
+           SPV and TraceSim are trademarks of Sapphire Verification.
+                                   spveda.com
+TraceSim: license acquired successfully.
+TraceSim: No newer eligible release is available.
+trsim: Native compilation succeeded; compiler=bundled TCC; wall=0.337924s; peak RSS=32980 KiB
+Time: 0 | Reset DUT
+Time: 0 | TASK: Reset DUT
+Time: 0 | tx=1 | done=0
+Time: 10 | Driving: 10100101
+Time: 10 | TASK: Send data: 10100101
+Time: 15 | tx=0 | done=0
+Time: 330 | TASK: DUT_tx=0, TB_tx=0
+Time: 335 | tx=1 | done=0
+Time: 650 | TASK: DUT_tx=1, TB_tx=1
+Time: 655 | tx=0 | done=0
+Time: 970 | TASK: DUT_tx=0, TB_tx=0
+Time: 975 | tx=1 | done=0
+Time: 1290 | TASK: DUT_tx=1, TB_tx=1
+Time: 1295 | tx=0 | done=0
+Time: 1610 | TASK: DUT_tx=0, TB_tx=0
+Time: 1930 | TASK: DUT_tx=0, TB_tx=0
+Time: 1935 | tx=1 | done=0
+Time: 2250 | TASK: DUT_tx=1, TB_tx=1
+Time: 2255 | tx=0 | done=0
+Time: 2570 | TASK: DUT_tx=0, TB_tx=0
+Time: 2575 | tx=1 | done=0
+Time: 2890 | TASK: DUT_tx=1, TB_tx=1
+Time: 2895 | tx=1 | done=0
+Time: 3205 | tx=1 | done=1
+Time: 3210 | TASK: DUT_tx=1, TB_tx=1
+Time: 3215 | tx=1 | done=0
+Time: 3220 | Driving: 01011010
+Time: 3220 | TASK: Send data: 01011010
+Time: 3225 | tx=0 | done=0
+Time: 3540 | TASK: DUT_tx=0, TB_tx=0
+Time: 3860 | TASK: DUT_tx=0, TB_tx=0
+Time: 3865 | tx=1 | done=0
+Time: 4180 | TASK: DUT_tx=1, TB_tx=1
+Time: 4185 | tx=0 | done=0
+Time: 4500 | TASK: DUT_tx=0, TB_tx=0
+Time: 4505 | tx=1 | done=0
+Time: 4820 | TASK: DUT_tx=1, TB_tx=1
+Time: 5140 | TASK: DUT_tx=1, TB_tx=1
+Time: 5145 | tx=0 | done=0
+Time: 5460 | TASK: DUT_tx=0, TB_tx=0
+Time: 5465 | tx=1 | done=0
+Time: 5780 | TASK: DUT_tx=1, TB_tx=1
+Time: 5785 | tx=0 | done=0
+Time: 6100 | TASK: DUT_tx=0, TB_tx=0
+Time: 6105 | tx=1 | done=0
+Time: 6415 | tx=1 | done=1
+Time: 6420 | TASK: DUT_tx=1, TB_tx=1
+Time: 6425 | tx=1 | done=0
+Time: 6430 | Driving: 00000000
+Time: 6430 | TASK: Send data: 00000000
+Time: 6435 | tx=0 | done=0
+Time: 6750 | TASK: DUT_tx=0, TB_tx=0
+Time: 7070 | TASK: DUT_tx=0, TB_tx=0
+Time: 7390 | TASK: DUT_tx=0, TB_tx=0
+Time: 7710 | TASK: DUT_tx=0, TB_tx=0
+Time: 8030 | TASK: DUT_tx=0, TB_tx=0
+Time: 8350 | TASK: DUT_tx=0, TB_tx=0
+Time: 8670 | TASK: DUT_tx=0, TB_tx=0
+Time: 8990 | TASK: DUT_tx=0, TB_tx=0
+Time: 9310 | TASK: DUT_tx=0, TB_tx=0
+Time: 9315 | tx=1 | done=0
+Time: 9625 | tx=1 | done=1
+Time: 9630 | TASK: DUT_tx=1, TB_tx=1
+Time: 9635 | tx=1 | done=0
+Time: 9640 | Driving: 11111111
+Time: 9640 | TASK: Send data: 11111111
+Time: 9645 | tx=0 | done=0
+Time: 9960 | TASK: DUT_tx=0, TB_tx=0
+Time: 9965 | tx=1 | done=0
+Time: 10280 | TASK: DUT_tx=1, TB_tx=1
+Time: 10600 | TASK: DUT_tx=1, TB_tx=1
+Time: 10920 | TASK: DUT_tx=1, TB_tx=1
+Time: 11240 | TASK: DUT_tx=1, TB_tx=1
+Time: 11560 | TASK: DUT_tx=1, TB_tx=1
+Time: 11880 | TASK: DUT_tx=1, TB_tx=1
+Time: 12200 | TASK: DUT_tx=1, TB_tx=1
+Time: 12520 | TASK: DUT_tx=1, TB_tx=1
+Time: 12525 | tx=1 | done=0
+Time: 12835 | tx=1 | done=1
+Time: 12840 | TASK: DUT_tx=1, TB_tx=1
+Time: 12845 | tx=1 | done=0
+Time: 12850 | TASK: Check it tx=1 while idle
+TraceSim Native simulated time: 13850 ticks (1e-9s)
+TraceSim Native simulation wall: 0.040957s; CPU: 0.037826s
+TraceSim Native simulation speed: 0.000338157 simulated seconds/second
+trsim: Native simulation succeeded; compiler=bundled TCC; wall=0.640438s; peak RSS=32936 KiB

@@ -1,0 +1,103 @@
+{
+ "path": "/Users/yuval/Projects/labs/lab_9_async_fifo/build/spv/behavioral/tb_chip_top/tb_chip_top.fst",
+ "t0": 1783385,
+ "t1": 1856755,
+ "cursor": 1803885,
+ "timescale": "1 ns",
+ "grid": true,
+ "snap": true,
+ "full_names": false,
+ "row_height": 22,
+ "markers": [
+  {
+   "name": "1",
+   "time": 1803885
+  },
+  {
+   "name": "2",
+   "time": 1855255
+  }
+ ],
+ "signals": [
+  {
+   "name": "rx",
+   "path": "tb_chip_top.uif.rx",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 4287289599
+  },
+  {
+   "name": "ren",
+   "path": "tb_chip_top.dut.chip_top_2clk_i.img_bus.ren",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 3013476351
+  },
+  {
+   "name": "rdata",
+   "path": "tb_chip_top.dut.chip_top_2clk_i.img_bus.rdata",
+   "kind": "signal",
+   "radix": 1,
+   "expanded": false,
+   "color": 1556676607
+  },
+  {
+   "name": "rd_reply",
+   "path": "tb_chip_top.dut.chip_top_2clk_i.sequencer_i.rd_reply",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 4289285631
+  },
+  {
+   "name": "seq_start",
+   "path": "tb_chip_top.dut.chip_top_2clk_i.seq_start",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 3013476351
+  },
+  {
+   "name": "rts",
+   "path": "tb_chip_top.uif.rts",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 4287289599
+  },
+  {
+   "name": "busy_tx",
+   "path": "tb_chip_top.dut.chip_top_2clk_i.busy_tx",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 4289285631
+  },
+  {
+   "name": "tx",
+   "path": "tb_chip_top.uif.tx",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 4287289599
+  },
+  {
+   "name": "msg_done",
+   "path": "tb_chip_top.dut.chip_top_2clk_i.msg_done",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 3013476351
+  },
+  {
+   "name": "busy",
+   "path": "tb_chip_top.dut.chip_top_2clk_i.busy",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 4289285631
+  }
+ ]
+}

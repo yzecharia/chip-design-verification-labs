@@ -1,0 +1,111 @@
+{
+ "path": "/Users/yuval/Projects/labs/lab_9_async_fifo/build/spv/behavioral/tb_rx_phy/tb_rx_phy.fst",
+ "t0": 3125,
+ "t1": 3445,
+ "cursor": 3225,
+ "timescale": "1 ns",
+ "grid": true,
+ "snap": true,
+ "full_names": false,
+ "row_height": 22,
+ "markers": [
+  {
+   "name": "1",
+   "time": 3225
+  },
+  {
+   "name": "2",
+   "time": 3385
+  }
+ ],
+ "signals": [
+  {
+   "name": "rx",
+   "path": "tb_rx_phy.rx",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 4287289599
+  },
+  {
+   "name": "rx_sync",
+   "path": "tb_rx_phy.dut.rx_sync",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 4287289599
+  },
+  {
+   "name": "rx_fall",
+   "path": "tb_rx_phy.dut.rx_fall",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 3013476351
+  },
+  {
+   "name": "state",
+   "path": "tb_rx_phy.dut.state",
+   "kind": "signal",
+   "radix": 3,
+   "expanded": false,
+   "color": 1810074367
+  },
+  {
+   "name": "baud_tick",
+   "path": "tb_rx_phy.dut.baud_tick",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 3013476351
+  },
+  {
+   "name": "slots",
+   "path": "tb_rx_phy.dut.slots_cnt",
+   "kind": "signal",
+   "radix": 3,
+   "expanded": false,
+   "color": 1810074367
+  },
+  {
+   "name": "mid_bit",
+   "path": "tb_rx_phy.dut.mid_bit",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 3013476351
+  },
+  {
+   "name": "end_bit",
+   "path": "tb_rx_phy.dut.end_bit",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 3013476351
+  },
+  {
+   "name": "bit_cnt",
+   "path": "tb_rx_phy.dut.data_cnt",
+   "kind": "signal",
+   "radix": 3,
+   "expanded": false,
+   "color": 1810074367
+  },
+  {
+   "name": "data",
+   "path": "tb_rx_phy.data",
+   "kind": "signal",
+   "radix": 1,
+   "expanded": false,
+   "color": 1556676607
+  },
+  {
+   "name": "done",
+   "path": "tb_rx_phy.done",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 3013476351
+  }
+ ]
+}

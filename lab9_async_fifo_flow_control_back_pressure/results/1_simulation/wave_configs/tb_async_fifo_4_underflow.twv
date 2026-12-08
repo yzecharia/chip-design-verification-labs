@@ -1,0 +1,99 @@
+{
+ "path": "/Users/yuval/Projects/labs/lab_9_async_fifo/build/spv/behavioral/tb_async_fifo/tb_async_fifo.fst",
+ "t0": 12671,
+ "t1": 12951,
+ "cursor": 12821,
+ "timescale": "1 ns",
+ "grid": true,
+ "snap": true,
+ "full_names": false,
+ "row_height": 22,
+ "markers": [
+  {
+   "name": "1",
+   "time": 12821
+  }
+ ],
+ "signals": [
+  {
+   "name": "rclk",
+   "path": "tb_async_fifo.dut.rclk",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 2594550271
+  },
+  {
+   "name": "pop",
+   "path": "tb_async_fifo.dut.pop",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 3013476351
+  },
+  {
+   "name": "rptr",
+   "path": "tb_async_fifo.dut.rclk_block_i.r_ptr_bin",
+   "kind": "signal",
+   "radix": 3,
+   "expanded": false,
+   "color": 1810074367
+  },
+  {
+   "name": "wptr@R",
+   "path": "tb_async_fifo.dut.rclk_block_i.w_ptr_bin",
+   "kind": "signal",
+   "radix": 3,
+   "expanded": false,
+   "color": 1810074367
+  },
+  {
+   "name": "a_empty",
+   "path": "tb_async_fifo.dut.almost_empty",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 4289285631
+  },
+  {
+   "name": "empty",
+   "path": "tb_async_fifo.dut.empty",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 4289285631
+  },
+  {
+   "name": "r_err",
+   "path": "tb_async_fifo.dut.r_internal_err",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 4284243199
+  },
+  {
+   "name": "clear",
+   "path": "tb_async_fifo.dut.clear",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 3013476351
+  },
+  {
+   "name": "clear_busy",
+   "path": "tb_async_fifo.dut.clear_busy",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 4289285631
+  },
+  {
+   "name": "clear_pulse",
+   "path": "tb_async_fifo.dut.clear_pulse",
+   "kind": "signal",
+   "radix": 0,
+   "expanded": false,
+   "color": 3013476351
+  }
+ ]
+}
